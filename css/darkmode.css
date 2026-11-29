@@ -100,11 +100,10 @@ body {
 #filters .btn,
 #options .btn,
 #sorting .btn {
-	border-color: #585858;
-	background: linear-gradient(#4c4c4c, var(--bgDark));
 	color: var(--text);
-	box-shadow: 1px 1px 3px #000000;
+	border-image-source: url("../images/btn6.png");
 }
+
 .filterDateEnable { color: #585858 !important; }
 .checkboxOption,
 #separateByDateOptions {	color: var(--text); }
@@ -115,15 +114,15 @@ body {
 	color: var(--bgDark);
 }
 
-#lockMode,
-#viewMode {
-	background-color: #464646 !important;
+#lockMode::after,
+#viewMode::after {
 	filter: saturate(12) grayscale(1);
 }
 
 .selectedFilter,
 .selectedOption {
 	color: var(--bgDark) !important;
+	border-image-source: url("../images/btn2.png");
 }
 
 
@@ -236,13 +235,6 @@ body {
 }
 
 
-#mobileMenu .btn {
-	color: var(--text);
-	border: 2px solid #585858;
-	background: linear-gradient(var(--bgDark), #4c4c4c);
-	box-shadow: 1px 1px 3px #000000;
-}
-
 #mobileMenu .btn:hover,
 .mobileMenu_selected {
 	border-color: #585858;
@@ -254,29 +246,15 @@ body {
 
 @media only screen and (max-width: 1024px) {
 
-	body {
-		background-color: transparent;
-		background-image: url("../images/bg3.png");
-	}
-
-	#leftSide {
-		background-image: none;
-	}
-
 	#options {
 		background-image: none;
-	}
-
-	#lockMode, #viewMode {
-		background-color: #E6E6E6 !important;
-		filter: none;
 	}
 
 	#news ul li:first-child {
 		color: #8aadbb;
 	}
 
-	#selectionOptions, #increaseOptions, #visibilityOptions, #sorting {
+	#selectionOptions, #increaseOptions, #visibilityOptions, #exportImportDiv, #sorting {
 		background-color: rgb(72 137 154 / 30%);
 	}
 
@@ -284,12 +262,23 @@ body {
 		color: white;
 		background-color: var(--blue3);
 	}
+	#exportImportZone {
+		background-color: white;
+		color: black;
+	}
+	
+	#lockMode::after,
+	#viewMode::after {
+		filter: none;
+	}
+
+	.checkboxOption, #separateByDateOptions, #news ul li {
+		color: var(--blue1);
+	}
 
 	#filters .btn, #options .btn, #sorting .btn {
-		border-color: var(--blue1);
-		background: linear-gradient(#ffffff, #cccccc);
 		color: var(--blue1);
-		box-shadow: 0px 0px 2px var(--blue1);
+		border-image-source: url("../images/btn1.png");
 	}
 
 	#userBtns label { background-color: #48899a; }
@@ -297,14 +286,10 @@ body {
 	#userBtns label:active { background-color: #4a7b8b; }
 	#userBtns input:checked + label { background-color: #055c73; }
 
-	.buttonGroupTitle, .buttonGroupTitle::before, .buttonGroupTitle::after {
+	.buttonGroupTitle, .buttonGroupTitle::before, .buttonGroupTitle::after,
+	.buttonGroupTitle2, .buttonGroupTitle2::before, .buttonGroupTitle2::after {
 		background-color: var(--blue2);
 	}
-
-	.buttonGroupTitle2, .buttonGroupTitle2::before, .buttonGroupTitle2::after {
-		background-color: var(--blue3);
-	}
-
 	.mobileMenu_selected {
 		color: var(--blue1) !important;
 	}

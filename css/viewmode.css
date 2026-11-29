@@ -24,13 +24,11 @@
 #exportImportDiv { display: none; }
 
 #viewMode {
-	border: 2px solid #7a7710 !important;
-	background-image: url(../images/view2.png) !important;
-	background-size: contain !important;
-	background-repeat: no-repeat !important;
-	background-position: center !important;
-	background-color: #F1E57D !important;
+	border-image-source: url("../images/btn5.png") !important;
+}
+#viewMode::after {
 	filter: none;
+	background-image: url(../images/view2.png);
 }
 
 #pairsCounterFound,
@@ -83,14 +81,4 @@
 	display: flex !important;
 	flex-wrap: wrap !important;
 	justify-content: space-between !important;
-}
-
-@media only screen and (max-width: 1024px) {
-	.syncPair:hover > .syncInfos {
-		display: none !important;
-	}
-
-	#viewMode {
-		border: 1.2px solid #7a7710 !important;
-	}
 }

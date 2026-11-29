@@ -56,7 +56,6 @@ input:focus { outline: 0; }
 #version {
 	color: var(--blue1);
 	width: auto;
-	padding: 0 10px;
 	position: absolute;
 	left: 0;
 	font-size: 20px;
@@ -106,8 +105,7 @@ input:focus { outline: 0; }
 	background-image: url("../images/bg2.png");
 	background-attachment: fixed;
 	text-align: center;
-	padding: 20px;
-	padding-top: 0;
+	padding: 0 20px 20px;
 	width: 25%;
 	z-index: 10;
 	margin: 0 auto;
@@ -138,7 +136,6 @@ input:focus { outline: 0; }
 }
 
 #news {
-	width: 95%;
 	display: flex;
 	justify-content: space-between;
 	font-size: 13px;
@@ -197,13 +194,13 @@ input:focus { outline: 0; }
 
 #search {
 	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B", "Tahoma";
-	width: calc(calc(100% / 1) - 24px);
-	padding: 3px 9px;
+	width: 100%;
+	padding: 4px 8px;
 	color: white;
 	background-color: var(--blue3);
-	border: 2px solid transparent;
+	border: 2px solid #2d2d2d1a;
 	border-radius: 5px;
-	margin: 5px;
+	margin: 12px 0;
 }
 
 #search::placeholder {
@@ -227,9 +224,10 @@ input:focus { outline: 0; }
 }
 
 #btnDate {
-	min-width: 20% !important;
+	width: 26% !important;
 	padding: 0 !important;
 	text-align: center !important;
+	line-height: 0;
 }
 
 /* class for elements during search */
@@ -242,31 +240,25 @@ input:focus { outline: 0; }
 }
 
 #exportImportDiv {
-	background-color: rgb(72 137 154 / 30%);
-	border-radius: 5px;
-	padding: 10px 5px;
-	margin: 12px auto;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	width: 95%;
 }
 
 #exportImportOptions {
 	display: flex;
 	justify-content: space-between;
 	margin: auto;
-	width: 98%;
+	width: 100%;
 }
 
 #exportImportOptions .btn {
-	width: 49% !important;
+	width: calc(100% / 3) !important;
 }
 
 #exportImportZone {
 	width: 96%;
 	resize: vertical;
-	margin: auto;
 	border-radius: 2px;
 	min-height: 50px;
 	height: 100px;
@@ -287,7 +279,7 @@ input:focus { outline: 0; }
 }
 
 #showSorting, #takeScreenshot {
-	width: calc(calc(100% / 3)* 0.75 - 6px) !important;
+	width: calc(100% / 4) !important;
 	border-bottom-right-radius: 0 !important;
 	border-right: 0 !important;
 	margin-right: 0 !important;
@@ -298,12 +290,11 @@ input:focus { outline: 0; }
 }
 
 #sortingOrder, #takeScreenshot2 {
-	width: calc(calc(100% / 3)* 0.25 - 6px) !important;
+	width: calc(100% / 12) !important;
 	border-top-left-radius: 0 !important;
 	border-left: 0 !important;
 	margin-left: 0 !important;
 	text-align: center !important;
-	padding: 0;
 }
 
 #takeScreenshot img {
@@ -334,40 +325,40 @@ input:focus { outline: 0; }
 }
 
 
-.buttonGroup {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
-}
+.buttonGroup,
 .buttonGroup2 {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
+}
+
+.buttonGroup2 {
 	width: 100%;
 }
 
-.buttonGroup .extendedIcon, .buttonGroup2 .extendedIcon,
-.groupClose *:not(.buttonGroupTitle):not(.buttonGroupTitle2) {
-	display: none;
+.buttonGroup .extendedIcon,
+.buttonGroup2 .extendedIcon,
+.groupClose *:not(.buttonGroupTitle):not(.buttonGroupTitle2):not(.extendedIcon) {
+	display: none !important;
 }
 .groupClose .extendedIcon {
 	display: block !important;
 	right: 5px !important;
 }
 
-.group2inLine .btn { min-width: calc(calc(100% / 2) - 15px) !important; }
-.group4inLine .btn { min-width: calc(calc(100% / 4) - 10px) !important; }
-.group6inLine .btn { min-width: calc(calc(100% / 6) - 9px) !important; }
-.group8inLine .btn { min-width: calc(calc(100% / 7) - 8.4px) !important }
+.group2inLine .btn { width: calc(100% / 2) !important; }
+.group4inLine .btn { width: calc(100% / 4) !important; }
+.group6inLine .btn { width: calc(100% / 6) !important; }
+.group7inLine .btn { width: calc(100% / 7) !important; }
+.group8inLine .btn { width: calc(100% / 8) !important; }
 
 .buttonGroupTitle, .buttonGroupTitle2 {
 	background-color: var(--blue2);
 	color: white;
-	margin: 8px 28px;
-	margin-top: 20px;
-	padding: 2px;
+	margin: 8px 16px;
+	margin-top: 24px;
 	width: 100%;
-	height: 26px;
+	height: 28px;
 	position: relative;
 	display: flex;
 	justify-content: center;
@@ -375,7 +366,7 @@ input:focus { outline: 0; }
 }
 .buttonGroupTitle2 {
 	background-color: var(--blue3);
-	margin: 8px 40px;
+	margin: 8px 32px;
 	line-height: 20px;
 	width: 100%;
 }
@@ -409,7 +400,7 @@ input:focus { outline: 0; }
 }
 
 #ingameThemeSkills .btn {
-	width: 40% !important;
+	width: 45% !important;
 }
 
 
@@ -474,15 +465,13 @@ input:focus { outline: 0; }
 	align-items: center;
 }
 .increaseOptions2 .btn {
-	width: auto !important;
-	min-width: calc(calc(100% / 8) - 6px) !important;
+	width: calc(100% / 8) !important;
 }
 .increaseOptions3 .btn, #unlockEXRole {
-	width: auto !important;
-	min-width: calc(calc(100% / 4) - 6px) !important;
+	width: calc(100% / 4) !important;
 }
 
-#increaseBtns img { margin: auto 2px; filter: saturate(0.2); top: 2px; }
+#increaseBtns img { margin: 0 2px; filter: saturate(0.2); }
 #increaseBtns:hover img,
 #increaseBtns[class="btn btnBlue"] img { filter: saturate(1); }
 
@@ -514,8 +503,7 @@ input:focus { outline: 0; }
 
 #selectionHearts2 { width: 75%; }
 #selectionHearts2 .btn {
-	width: auto !important;
-	min-width: calc(calc(100% / 6) - 6px) !important;
+	width: calc(100% / 6) !important;
 }
 
 #selectionHearts3 { width: 25%; }
@@ -526,26 +514,24 @@ input:focus { outline: 0; }
 	width: 100%;
 }
 #selectionHearts3 .btn {
-	width: auto !important;
-	min-width: calc(calc(100% / 2) - 6px) !important;
+	width: calc(100% / 2) !important;
 }
 #selectionHearts3 > .btn:last-child {
-	min-width: calc(calc(100% / 1) - 6px) !important;
+	width: calc(100% / 1) !important;
 }
 
 
 #selectionOptions,
 #increaseOptions,
 #visibilityOptions,
+#exportImportDiv,
 #sorting {
 	background-color: rgb(72 137 154 / 30%);
 	border-radius: 5px;
 	padding: 10px;
 	padding-bottom: 15px;
-	margin: auto;
-	margin-top: 12px;
-	margin-bottom: 10px;
-	width: 95%;
+	margin: 12px auto;
+	width: 100%;
 }
 
 #selectionBtns[class="btn btnBlue"] ~ #increaseBtns[class="btn btnBlue"] ~ #selectionOptions,
@@ -638,9 +624,7 @@ input:focus { outline: 0; }
 	display: none;
 }
 #userBtns label {
-	width: auto;
-	min-width: calc(calc(100% / 5) - 5px) !important;
-	max-width: calc(calc(100% / 5) - 5px) !important;
+	width: calc(100% / 5);
 	background-color: var(--blue2);
 	cursor: pointer;
 	display: flex;
@@ -656,7 +640,7 @@ input:focus { outline: 0; }
 }
 #userBtns label:hover { background-color: #7ba7b5; }
 #userBtns label:active { background-color: #4a7b8b; z-index: 10; }
-#userBtns input:checked + label { background-color: #055c73; }
+#userBtns input:checked + label { background-color: var(--blue1); }
 
 .tabContent {
 	display: none;
@@ -681,30 +665,23 @@ input:focus { outline: 0; }
 #filters .btn,
 #options .btn,
 #userBtns .btn,
-#sorting .btn {
-	width: calc(calc(100% / 3) - 12px);
-	height: 26px;
-	outline: none;
-	border: 2px solid #538291;
-	background: linear-gradient(#ffffff, #cccccc);
+#sorting .btn,
+#mobileMenu .btn {
+	width: calc(100% / 3);
+	height: 32px;
+	background: transparent;
 	color: var(--blue1);
-	border-top-left-radius: 6px;
-	border-top-right-radius: 2px;
-	border-bottom-right-radius: 6px;
-	border-bottom-left-radius: 2px;
-	box-shadow: 1px 1px 3px var(--blue1);
 	transition-duration: 50ms;
 	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B";
-	text-align: left;
 	position: relative;
 	white-space: nowrap;
-	overflow: hidden;
-	margin: 3px 3px;
-}
-
-#filters .btn {
-	width: auto;
-	min-width: calc(calc(100% / 3) - 12px);
+	margin: 1px 0;
+	display: flex;
+	align-items: center;
+	padding-bottom: 4px;
+	border-width: 10px;
+	border-image-source: url("../images/btn1.png");
+	border-image-slice: 15 15 fill;
 }
 
 #visibilityMode {
@@ -714,17 +691,12 @@ input:focus { outline: 0; }
 	width: 100%;
 }
 #visibilityMode .btn {
-	width: auto;
-	min-width: calc(calc(100% / 4) - 6px);
+	width: calc(100% / 4);
 }
 
-#allVisible,
-#selectedVisible {
-	min-width: calc(calc(100% / 6) - 6px) !important;
-}
 #notSelectedVisible,
 #datamineVisible {
-	min-width: calc(calc(100% / 3) - 6px) !important;
+	width: calc(100% / 2) !important;
 }
 
 #visibilityOptions {
@@ -753,7 +725,6 @@ input:focus { outline: 0; }
 	flex-wrap: wrap;
 	text-align: left;
 	width: 94%;
-	margin-left: 4.4%;
 }
 #separateByDateOptions > p {
 	margin: 0;
@@ -777,25 +748,34 @@ input:focus { outline: 0; }
 #sorting .btn:active {
 	transform: scale(0.95);
 	transition-duration: 50ms;
-	background: linear-gradient(#D1EC96, #B8F33B);
 	z-index: 3;
 }
 
 #lockMode,
 #viewMode {
-	width: calc(calc(100% / 3) * 0.5 - 8px) !important;
-	background-size: contain !important;
-	background-repeat: no-repeat !important;
-	background-position: center !important;
-	background-color: #E6E6E6 !important;
+	width: calc(100% / 6) !important;
 }
 
-#lockMode {
-	background-image: url(../images/lock1.png) !important;
+#lockMode::after,
+#viewMode::after {
+	content: " ";
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	padding: 0;
+	position: absolute;
+	top: -5px;
+	right: 0px;
+	bottom: -4px;
+	left: 0;
+	margin: auto;
 }
 
-#viewMode {
-	background-image: url(../images/view1.png) !important;
+#lockMode::after {
+	background-image: url(../images/lock1.png);
+}
+#viewMode::after {
+	background-image: url(../images/view1.png);
 }
 
 #allVisible:active,
@@ -803,9 +783,8 @@ input:focus { outline: 0; }
 #notSelectedVisible:active,
 #datamineVisible:active,
 .btnYellow {
-	background: linear-gradient(#e3ec96, #ffdd63) !important;
-	border: 2px solid #7a7710 !important;
 	color: #7a7710 !important;
+	border-image-source: url("../images/btn5.png") !important;
 }
 
 #selectionBtns:active,
@@ -815,15 +794,13 @@ input:focus { outline: 0; }
 #exportImportBtns:active,
 #sorting .btn:active,
 .btnBlue {
-	background: linear-gradient(#9ed2ff, #819cff) !important;
-	border: 2px solid #4677d1 !important;
+	border-image-source: url("../images/btn4.png") !important;
 	color: #325fb3 !important;
 }
 
 #removeFilters:active,
 .btnRed {
-	background: linear-gradient(#ec9696, #ff6363) !important;
-	border: 2px solid #af2929 !important;
+	border-image-source: url("../images/btn3.png") !important;
 	color: #7a1010 !important;
 }
 
@@ -834,15 +811,8 @@ input:focus { outline: 0; }
 }
 
 .btnBlue + #sortingOrder {
-	background: linear-gradient(#9ed2ff, #819cff) !important;
-	border: 2px solid #4677d1 !important;
+	border-image-source: url("../images/btn4.png") !important;
 	color: #325fb3 !important;
-}
-
-#selectionPairs .btn, #sorting .btn {
-	width: auto;
-	max-width: calc(calc(100% / 3) - 6px);
-	min-width: calc(calc(100% / 3) - 6px);
 }
 
 #filters .btn img {
@@ -854,26 +824,18 @@ input:focus { outline: 0; }
 .selectedFilter,
 .selectedOption,
 .filterDateEnable {
-	background: linear-gradient(#D1EC96, #B8F33B) !important;
+	border-image-source: url("../images/btn2.png") !important;
 	transition-duration: 500ms;
 }
 .filterToHide {
-	background: linear-gradient(#ff9f9f, #ff6b6b) !important;
-	color: #7b3d3d !important;
-	border-color: #cc5353 !important;
+	border-image-source: url("../images/btn3.png") !important;
+	color: #7a1010 !important;
 }
 
 #userBtns .buttonGroup:first-child .buttonGroupTitle {
 	margin-top: 12px;
 }
 
-.syncUserBtnFav,
-.syncUserBtnSyncLevel,
-.syncUserBtnStar {
-	margin: 0px 3px;
-	text-align: center !important;
-	min-height: 26px;
-}
 .syncUserBtnSyncLevel img {
 	height: 18px !important;
 }
@@ -897,7 +859,6 @@ input:focus { outline: 0; }
 
 #credits {
 	color: var(--blue1);
-	margin: auto;
 	margin: 32px 0;
 	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B";
 	text-align: center;
@@ -924,7 +885,6 @@ input:focus { outline: 0; }
 
 
 #rightSide {
-	background-image: url("../images/bg.png");
 	background-attachment: fixed;
 	padding: 20px;
 	width: 68.68%;
@@ -987,9 +947,6 @@ input:focus { outline: 0; }
 	align-items: center;
 	flex-wrap: wrap;
 	font-size: 18px;
-}
-
-#filtersUsed .filterDate {
 }
 
 #filtersUsed span,
@@ -1066,8 +1023,12 @@ input:focus { outline: 0; }
 	display: none;
 }
 
-.syncStar img {
-	width: 100%;
+.syncStar img,
+.syncFav img,
+.syncLevel img,
+.syncGrid img,
+.syncRoleEX img,
+.syncImages img {
 	pointer-events: none !important;
 	-webkit-touch-callout: none !important;
 	-webkit-user-select: none !important;
@@ -1075,6 +1036,10 @@ input:focus { outline: 0; }
 	-moz-user-select: none !important;
 	-o-user-select: none !important;
 	user-select: none !important;
+}
+
+.syncStar img {
+	width: 100%;
 }
 
 .syncFav {
@@ -1093,13 +1058,6 @@ input:focus { outline: 0; }
 	top: 0;
 	right: 0;
 	width: 100%;
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
 }
 
 .selected .syncFav {
@@ -1135,12 +1093,6 @@ input:focus { outline: 0; }
 	max-width: 22px;
 	max-height: 22px;
 	pointer-events: auto !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
 }
 /*bg color of selected heart when heart selection*/
 .selected .syncFav:hover img[class="currentImage"] {
@@ -1181,13 +1133,6 @@ input:focus { outline: 0; }
 .syncLevel img,
 .syncGrid img {
 	width: 100%;
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
 }
 
 .syncRoles {
@@ -1229,13 +1174,6 @@ input:focus { outline: 0; }
 .syncRoleEX img {
 	position: absolute;
 	width: 100%;
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
 }
 
 .syncImages {
@@ -1257,13 +1195,6 @@ input:focus { outline: 0; }
 .syncImages img {
 	width: 100%;
 	aspect-ratio: 1;
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
 }
 
 .syncLevel img,
