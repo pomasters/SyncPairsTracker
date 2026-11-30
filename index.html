@@ -202,7 +202,7 @@
 							<button type="button" class="btn syncUserBtnSyncLevel" value='data-currentlevel="3"'><img src="images/3.png"></button>
 							<button type="button" class="btn syncUserBtnSyncLevel" value='data-currentlevel="4"'><img src="images/4.png"></button>
 							<button type="button" class="btn syncUserBtnSyncLevel" value='data-currentlevel="5"'><img src="images/5.png"></button>
-							<button type="button" class="btn syncUserBtnStar" value='"syncRoleEX" data-currentimage="1"'><img src="images/icon_role_ex.png"><span class="tooltiptext">EX Role unlocked</span></button>
+							<button type="button" class="btn syncUserBtnStar" value='"syncRoleEX" data-currentimage="1"'><img src="images/icon_role_ex.png"><span class="tooltiptext tooltiptext2">EX Role</span></button>
 						</div>
 						<div id="tab3Content" class="tabContent group6inLine">
 							<button type="button" class="btn syncUserBtnSyncLevel" value='"syncLevel" data-currentimage="5"'><img src="images/1_2.png"></button>
@@ -210,7 +210,7 @@
 							<button type="button" class="btn syncUserBtnSyncLevel" value='"syncLevel" data-currentimage="7"'><img src="images/3_2.png"></button>
 							<button type="button" class="btn syncUserBtnSyncLevel" value='"syncLevel" data-currentimage="8"'><img src="images/4_2.png"></button>
 							<button type="button" class="btn syncUserBtnSyncLevel" value='"syncLevel" data-currentimage="9"'><img src="images/5_2.png"></button>
-							<button type="button" class="btn syncUserBtnSyncLevel" value='data-superawakening="true"'><img src="images/0_2.png"><span class="tooltiptext">Unlocked</span></button>
+							<button type="button" class="btn syncUserBtnSyncLevel" value='data-superawakening="true"'><img src="images/0_2.png"><span class="tooltiptext tooltiptext2">Unlocked</span></button>
 						</div>
 						<div id="tab4Content" class="tabContent group6inLine">
 							<button type="button" class="btn syncUserBtnSyncGrid" value='class="syncGrid" data-currentimage="0"'><img src="images/grid60.png"></button>
@@ -252,7 +252,7 @@
 						<button type="button" class="btn starBtn filterStar" value='"infoSyncPairRarity">3'><img src="images/star3.png"></button>
 						<button type="button" class="btn starBtn filterStar" value='"infoSyncPairRarity">4'><img src="images/star4.png"></button>
 						<button type="button" class="btn starBtn filterStar" value='"infoSyncPairRarity">5'><img src="images/star5.png"></button>
-						<button type="button" class="btn starBtn" value='EXPose">true'><img src="images/star6.png"><span class="tooltiptext">Can EX</span></button>
+						<button type="button" class="btn starBtn" value='EXPose">true'><img src="images/star6.png"><span class="tooltiptext tooltiptext2">Can EX</span></button>
 					</div>
 
 					<div class="buttonGroup">
@@ -457,6 +457,45 @@
 						<button type="button" class="btn hide" value='Break: Sync'><img src="images/break_sync.png">S-Move Break</button>
 					</div>
 
+					<div class="buttonGroup group8inLine">
+						<div class="buttonGroupTitle">Stats<i class="moreInfoIcon bi bi-question-circle"></i>
+								<span class="tooltiptext">As written in the game's texts<br>(Moves, Passives, Grid)<br>
+									<code>Raises [the user’s/an ally/all allied sync pairs]</code> → Self / An ally / All allies<br>
+									[An ally / All allies] includes Self.<br>
+									<code>Lowers [the target’s/all opposing sync pairs]</code> → An opponent / All opponents (includes 1 opp)<br>
+									<br>No complex interaction between passives/moves. A passive's target may differ from the move's effective target (Reshiram, Red 96, ...)
+								</span>
+								<i class="extendedIcon bi bi-chevron-compact-down"></i>
+							</div>
+						<button type="button" class="btn" value='Stat Boost: Attack'><img src="images/stats/raise_attack.png"></button>
+						<button type="button" class="btn" value='Stat Boost: Defense'><img src="images/stats/raise_defense.png"></button>
+						<button type="button" class="btn" value='Stat Boost: SpAtk'><img src="images/stats/raise_spatk.png"></button>
+						<button type="button" class="btn" value='Stat Boost: SpDef'><img src="images/stats/raise_spdef.png"></button>
+						<button type="button" class="btn" value='Stat Boost: Speed'><img src="images/stats/raise_speed.png"></button>
+						<button type="button" class="btn" value='Stat Boost: Accuracy'><img src="images/stats/raise_accuracy.png"></button>
+						<button type="button" class="btn" value='Stat Boost: Evasiveness'><img src="images/stats/raise_evasiveness.png"></button>
+						<button type="button" class="btn" value='Stat Boost: Crit'><img src="images/stats/raise_crit.png"></button>
+					</div>
+					<div class="buttonGroup group8inLine">
+						<div class="buttonGroupTitle hide">Stats2<i class="extendedIcon bi bi-chevron-compact-down"></i></div>
+						<button type="button" class="btn" value='Stat Drop: Attack'><img src="images/stats/lower_attack.png"></button>
+						<button type="button" class="btn" value='Stat Drop: Defense'><img src="images/stats/lower_defense.png"></button>
+						<button type="button" class="btn" value='Stat Drop: SpAtk'><img src="images/stats/lower_spatk.png"></button>
+						<button type="button" class="btn" value='Stat Drop: SpDef'><img src="images/stats/lower_spdef.png"></button>
+						<button type="button" class="btn" value='Stat Drop: Speed'><img src="images/stats/lower_speed.png"></button>
+						<button type="button" class="btn" value='Stat Drop: Accuracy'><img src="images/stats/lower_accuracy.png"></button>
+						<button type="button" class="btn" value='Stat Drop: Evasiveness'><img src="images/stats/lower_evasiveness.png"></button>
+						<button type="button" class="btn" value='Stat Drop: Crit'><img src="images/stats/lower_crit.png"></button>
+					</div>
+					<div class="buttonGroup">
+						<div class="buttonGroupTitle hide">Target<i class="extendedIcon bi bi-chevron-compact-down"></i></div>
+						<button type="button" class="btn" value=': An Ally'>An ally</button>
+						<button type="button" class="btn" value=': All Allies'>All allies</button>
+						<button type="button" class="btn" value=': Self'>Self</button>
+						<button type="button" class="btn" value=': An Opponent'>An opponent</button>
+						<button type="button" class="btn" value=': All Opponents'>All opponents</button>
+					</div>
+
 					<div class="buttonGroup groupClose group4inLine">
 						<div class="buttonGroupTitle">Rebuff<i class="extendedIcon bi bi-chevron-compact-down"></i></div>
 						<button type="button" class="btn" value='Rebuff: Normal'><img src="images/field/rebuffd_normal.png">Rebuff</button>
@@ -480,6 +519,34 @@
 						<button type="button" class="btn" value='Rebuff: Stellar'><img src="images/field/rebuffd_stellar.png">Rebuff</button>
 						<button type="button" class="btn" value='Rebuff: Weakness'>Weakness</button>
 						<button type="button" class="btn" value='Up Rebuff'>Rebuff Up</button>
+					</div>
+
+					<div class="buttonGroup groupClose">
+						<div class="buttonGroupTitle">Moves<i class="extendedIcon bi bi-chevron-compact-down"></i></div>
+						<button type="button" class="btn" value='AttackMovePhysical'><img src="images/category_physical.png">Move</button>
+						<button type="button" class="btn" value='AttackMoveSpecial'><img src="images/category_special.png">Move</button>
+						<button type="button" class="btn" value='AttackMoveStatus'><img src="images/category_status.png">Move</button>
+						<button type="button" class="btn" value='SyncMovePhysical'><img src="images/category_physical.png">Sync Move</button>
+						<button type="button" class="btn" value='SyncMoveSpecial'><img src="images/category_special.png">Sync Move</button>
+						<button type="button" class="btn" value='SyncMoveStatus'><img src="images/category_status.png">Sync Move</button>
+						<button type="button" class="btn" value="MoveTypeNormal"><img src="images/type_normal.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeFire"><img src="images/type_fire.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeWater"><img src="images/type_water.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeElectric"><img src="images/type_electric.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeGrass"><img src="images/type_grass.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeIce"><img src="images/type_ice.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeFighting"><img src="images/type_fighting.png">Move</button>
+						<button type="button" class="btn" value="MoveTypePoison"><img src="images/type_poison.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeGround"><img src="images/type_ground.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeFlying"><img src="images/type_flying.png">Move</button>
+						<button type="button" class="btn" value="MoveTypePsychic"><img src="images/type_psychic.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeBug"><img src="images/type_bug.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeRock"><img src="images/type_rock.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeGhost"><img src="images/type_ghost.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeDragon"><img src="images/type_dragon.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeDark"><img src="images/type_dark.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeSteel"><img src="images/type_steel.png">Move</button>
+						<button type="button" class="btn" value="MoveTypeFairy"><img src="images/type_fairy.png">Move</button>
 					</div>
 
 					<div class="buttonGroup">
@@ -510,12 +577,12 @@
 					<div class="buttonGroup">
 						<div class="buttonGroupTitle">Other<i class="extendedIcon bi bi-chevron-compact-down"></i></div>
 						<button type="button" class="btn" value='Mega Evolution'><img src="images/icon_mega.png">Mega</button>
-						<button type="button" class="btn" value='Dynamax'><img src="images/icon_dynamax.png">Dynamax</button>
-						<button type="button" class="btn" value='Buddy Move'><img src="images/icon_bmove.png">B Move</button>
 						<button type="button" class="btn" value='ZMove'><img src="images/icon_zcrystal.png">Z-Move</button>
+						<button type="button" class="btn" value='Dynamax'><img src="images/icon_dynamax.png">Dynamax</button>
 						<button type="button" class="btn" value='Terastallization'><img src="images/icon_tera.png">Terastal</button>
-						<button type="button" class="btn" value='Song Key'><img src="images/icon_songkey.png">Song Key</button>
+						<button type="button" class="btn" value='Buddy Move'><img src="images/icon_bmove.png">B Move</button>
 						<button type="button" class="btn" value='ItemBerry'><img src="images/icon_sitrus.png">Berry</button>
+						<button type="button" class="btn" value='Song Key'><img src="images/icon_songkey.png">Song Key</button>
 						<button type="button" class="btn smallerText" value='Superawakening">true'><img src="images/0_2.png">Superawakening</button>
 					</div>
 
@@ -528,34 +595,6 @@
 						<button type="button" class="btn filterSeasonal" value='Fall'>Fall</button>
 						<button type="button" class="btn filterSeasonal" value='Holiday'>Holiday</button>
 						<button type="button" class="btn" value='Anniversary'><img src="images/icon_anniv.png">Anniversary</button>
-					</div>
-
-					<div class="buttonGroup groupClose">
-						<div class="buttonGroupTitle">Moves<i class="extendedIcon bi bi-chevron-compact-down"></i></div>
-						<button type="button" class="btn" value='AttackMovePhysical'><img src="images/category_physical.png">Move</button>
-						<button type="button" class="btn" value='AttackMoveSpecial'><img src="images/category_special.png">Move</button>
-						<button type="button" class="btn" value='AttackMoveStatus'><img src="images/category_status.png">Move</button>
-						<button type="button" class="btn" value='SyncMovePhysical'><img src="images/category_physical.png">Sync Move</button>
-						<button type="button" class="btn" value='SyncMoveSpecial'><img src="images/category_special.png">Sync Move</button>
-						<button type="button" class="btn" value='SyncMoveStatus'><img src="images/category_status.png">Sync Move</button>
-						<button type="button" class="btn" value="MoveTypeNormal"><img src="images/type_normal.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeFire"><img src="images/type_fire.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeWater"><img src="images/type_water.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeElectric"><img src="images/type_electric.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeGrass"><img src="images/type_grass.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeIce"><img src="images/type_ice.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeFighting"><img src="images/type_fighting.png">Move</button>
-						<button type="button" class="btn" value="MoveTypePoison"><img src="images/type_poison.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeGround"><img src="images/type_ground.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeFlying"><img src="images/type_flying.png">Move</button>
-						<button type="button" class="btn" value="MoveTypePsychic"><img src="images/type_psychic.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeBug"><img src="images/type_bug.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeRock"><img src="images/type_rock.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeGhost"><img src="images/type_ghost.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeDragon"><img src="images/type_dragon.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeDark"><img src="images/type_dark.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeSteel"><img src="images/type_steel.png">Move</button>
-						<button type="button" class="btn" value="MoveTypeFairy"><img src="images/type_fairy.png">Move</button>
 					</div>
 
 					<div class="buttonGroup groupClose">

@@ -329,6 +329,9 @@ input:focus { outline: 0; }
 .buttonGroup2 {
 	display: flex;
 	flex-wrap: wrap;
+}
+
+.buttonGroup2 {
 	justify-content: center;
 }
 
@@ -344,6 +347,23 @@ input:focus { outline: 0; }
 .groupClose .extendedIcon {
 	display: block !important;
 	right: 5px !important;
+}
+
+.moreInfoIcon {
+	margin-left: 5px;
+	padding-right: 10px;
+}
+.moreInfoIcon:hover + .tooltiptext {
+	visibility: visible;
+	bottom: 125%;
+	width: 80%;
+	left: 10%;
+	right: 10%;
+	font-family: sans-serif;
+	background-color: #000000;
+}
+.moreInfoIcon:hover + .tooltiptext code {
+	color: var(--blue2);
 }
 
 .group2inLine .btn { width: calc(100% / 2) !important; }
@@ -581,17 +601,17 @@ input:focus { outline: 0; }
 /*https://www.w3schools.com/css/css_tooltip.asp*/
 .tooltiptext {
 	visibility: hidden;
-	width: 100px;
+	width: 100%;
 	background-color: rgb(0 0 0 / 80%);
 	color: #fff;
 	text-align: center;
 	border-radius: 3px;
-	padding: 2px 4px;
+	padding: 2px 8px;
 	position: absolute;
 	z-index: 10;
-	bottom: 150%;
-	left: 50%;
-	margin-left: -50px;
+	bottom: 200%;
+	left: 0;
+	right: 0;
 	white-space: normal;
 	pointer-events: none;
 }
@@ -607,6 +627,11 @@ input:focus { outline: 0; }
 }
 .btn:has(.tooltiptext) { overflow:visible !important; }
 .btn:hover .tooltiptext { visibility: visible; }
+
+.tooltiptext2 {
+	width: 150%;
+	left: -25%;
+}
 
 .btn[value*="Superawakening"] { font-size: 11px; }
 

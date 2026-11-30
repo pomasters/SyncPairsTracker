@@ -36,6 +36,40 @@ var DEFAULT_FAVS_VALUES = Array(syncFavImgs.length).fill("0").join(""); // 00000
 
 
 /* parameter "pairs" is the array containing all {syncpair} -- see syncpairs.js/eggs.js */
+/* Implied stat targets, for the same stat: a duo that can boost an ally / all allies can also boost itself,
+   and a duo that can lower all opponents can also lower one opponent.
+   The implied tag is displayed right before the tag it comes from, followed by DERIVED_TAG_SUFFIX. */
+const DERIVED_TAG_SUFFIX = " (derived)";
+const STAT_IMPLIED_TARGETS = {
+	boost: { "an ally": ["Self"], "all allies": ["Self"] },
+	drop:  { "all opponents": ["An Opponent"] }
+};
+
+function withDerivedStatTags(tagList) {
+	const statTag = /^(Stat (Boost|Drop): [^:]+): (Self|An Ally|All Allies|An Opponent|All Opponents)$/i;
+	const present = new Set(tagList.map(t => t.toLowerCase()));
+	const result = [];
+
+	tagList.forEach(tag => {
+		const match = statTag.exec(tag);
+		const implied = match
+			? (STAT_IMPLIED_TARGETS[match[2].toLowerCase()][match[3].toLowerCase()] || [])
+			: [];
+
+		implied.forEach(target => {
+			const derived = `${match[1]}: ${target}`;
+			if(!present.has(derived.toLowerCase())) {
+				present.add(derived.toLowerCase());
+				result.push(derived + DERIVED_TAG_SUFFIX);
+			}
+		});
+		result.push(tag);
+	});
+
+	return result;
+}
+
+
 function generatePairsHTML(pairs) {
 	var result = "";
 
@@ -89,7 +123,7 @@ function generatePairHTML(pair, i) {
 				<p data-order="${ACQUISITIONORDER[pair.syncPairAcquisition.toLowerCase()]}" class="infoSyncPairAcquisition">${pair.syncPairAcquisition}</p>
 				<p data-order="${REGIONSORDER[pair.syncPairRegion.toLowerCase()]}" class="infoSyncPairRegion">${pair.syncPairRegion}</p>
 				<p class="infoSyncPairThemes">${tags(pair.themes, "theme_")}</p>
-				<p class="infoSyncPairTags">${tags(pair.tags, "")}</p>
+				<p class="infoSyncPairTags">${tags(withDerivedStatTags(pair.tags), "")}</p>
 			</div>
 		</div>`;
 }
@@ -1131,7 +1165,7 @@ function dateInterval() {
 
 	const removeFiltersEl = document.getElementById("removeFilters");
 	removeFiltersEl.classList.add("btnRed");
-	removeFiltersEl.innerHTML = `<i class="bi bi-x-square-fill"></i> Filters (${selectedFiltersCount + 1})`;
+	removeFiltersEl.innerHTML = `<i class="bi bi-x-square-fill"></i>&nbsp;Filters (${selectedFiltersCount + 1})`;
 
 	document.getElementById("mobileMenuFilters").classList.add("mobileMenu_selected");
 
@@ -1163,39 +1197,156 @@ function updateNews() {
 /* takes a string to search through each syncpair outerHTML
 input format : "search1,,search2,,search3"
 for each syncpair outerHTML, search all filters */
+
+const STAT_FILTER_REGEX = /^stat (?:boost|drop): (?:attack|defense|spatk|spdef|speed|accuracy|evasiveness|crit)$/i;
+
+const STAT_FILTER_TARGETS = new Set(["self", "an ally", "all allies", "an opponent", "all opponents"]);
+
+function isStatTargetFilter(value) {
+	const val = String(value).trim().toLowerCase();
+
+	return STAT_FILTER_REGEX.test(val) || STAT_FILTER_TARGETS.has(val);
+}
+
+/* Extract stat + target from each complete tag */
+function getStatTargetPairs(syncPair) {
+
+	const tagsText =
+		syncPair.querySelector(".infoSyncPairTags")?.textContent || "";
+
+	const statTagRegex =
+		/^(stat (?:boost|drop): (?:attack|defense|spatk|spdef|speed|accuracy|evasiveness|crit)):\s*(self|an ally|all allies|an opponent|all opponents)(?: \(derived\))?$/i;
+
+	const pairs = tagsText.split(/\s*,\s*/).map(tag => {
+
+		const match = tag.trim().match(statTagRegex);
+
+		return match
+			? {
+				stat: match[1].toLowerCase(),
+				target: match[2].toLowerCase()
+			}
+			: null;
+
+	}).filter(Boolean);
+
+	return pairs;
+}
+
+/* Evaluate ONE stat / target token for a syncpair.
+   - stat token  : looked up on the tags (stat + target on the SAME tag)
+   - target token: when a positive stat is selected, the target is applied to
+				   that stat (see "stat" below); otherwise it is looked up alone */
+function matchesStatTargetToken(token, pairs, ctx) {
+
+	const isStat = STAT_FILTER_REGEX.test(token.val);
+
+	if(token.neg) {
+		return isStat
+			? !pairs.some(pair => pair.stat === token.val)
+			: !pairs.some(pair => pair.target === token.val);
+	}
+
+	if(isStat) {
+		// no target selected: the stat alone is enough
+		if(!ctx.positiveTargets.length) {
+			return pairs.some(pair => pair.stat === token.val);
+		}
+
+		// targets selected: stat + target must be on the same tag
+		return FILTER_MODE === "&"
+			? ctx.positiveTargets.every(target =>
+				pairs.some(pair => pair.stat === token.val && pair.target === target))
+			: pairs.some(pair =>
+				pair.stat === token.val && ctx.positiveTargets.includes(pair.target));
+	}
+
+	// positive target with a stat selected, the target is already checked by the stat token
+	if(ctx.hasPositiveStat) return true;
+
+	return pairs.some(pair => pair.target === token.val);
+}
+
+
+
 function search(input) {
+
 	const tokens = input.map(f => {
-		const val = f.val.trim().toLowerCase();
-		return val ? { category: f.category, neg: f.neg, val } : null;
+		let val = f.val.trim().toLowerCase();
+
+		if(!val) return null;
+
+		/* The Target buttons have values like ": All Allies": remove the leading ":" so that
+		   they are recognised as stat targets (and not searched as raw text in the whole card) */
+		const bare = val.replace(/^:\s*/, "");
+		if(STAT_FILTER_TARGETS.has(bare)) val = bare;
+
+		return {
+			category: f.category,
+			neg: f.neg,
+			val
+		};
 	}).filter(Boolean);
 
 	const hasTokens = tokens.length > 0;
 
 	const byCategory = new Map();
+
 	tokens.forEach(t => {
-		if(!byCategory.has(t.category)) byCategory.set(t.category, []);
+		if(!byCategory.has(t.category)) {
+			byCategory.set(t.category, []);
+		}
 		byCategory.get(t.category).push(t);
 	});
-	const categorizedTokens = Array.from(byCategory.values());
+
+	const categorizedTokens = Array.from(byCategory.entries());
+
+	const statCtx = {
+		positiveTargets: tokens
+			.filter(t => !t.neg && STAT_FILTER_TARGETS.has(t.val))
+			.map(t => t.val),
+		hasPositiveStat: tokens
+			.some(t => !t.neg && STAT_FILTER_REGEX.test(t.val))
+	};
 
 	Array.from(document.getElementsByClassName("syncPair")).forEach(syncPair => {
+
 		syncPair.classList.remove("found", "notFound");
 
 		const text = syncPair.outerHTML.replaceAll("&lt;&gt;", "<>").toLowerCase();
 
 		if(!hasTokens) return;
 
-		/* within a category, filters are combined following the global AND/OR mode */
-		const categoryMatches = categorizedTokens.map(catTokens => {
-			const results = catTokens.map(t => t.neg ? !text.includes(t.val) : text.includes(t.val));
-			return FILTER_MODE === "&" ? results.every(Boolean) : results.some(Boolean);
+		/* Categories are always combined with AND */
+		const pairs = getStatTargetPairs(syncPair);
+
+		const categoryMatches = categorizedTokens.map(([category, catTokens]) => {
+
+			const results = catTokens.map(t => {
+
+				// Stat and target filters are checked on the parsed tags
+				if(isStatTargetFilter(t.val)) {
+					return matchesStatTargetToken(t, pairs, statCtx);
+				}
+
+				// Every other filter keeps its original behaviour
+				return t.neg
+					? !text.includes(t.val)
+					: text.includes(t.val);
+			});
+
+			return FILTER_MODE === "&"
+				? results.every(Boolean)
+				: results.some(Boolean);
 		});
 
-		/* categories are always combined together with AND */
 		const overallMatch = categoryMatches.every(Boolean);
 
-		if(overallMatch) syncPair.classList.add("found");
-		else syncPair.classList.add("notFound");
+		if(overallMatch) {
+			syncPair.classList.add("found");
+		} else {
+			syncPair.classList.add("notFound");
+		}
 	});
 
 	countSelection();
@@ -1271,11 +1422,11 @@ function searchFilters() {
 	if(filters.length > 0) {
 		removeBtn.classList.add("btnRed");
 		mobileMenu.classList.add("mobileMenu_selected");
-		removeBtn.innerHTML = `<i class="bi bi-x-square-fill"></i> Filters (${filters.length})`;
+		removeBtn.innerHTML = `<i class="bi bi-x-square-fill"></i>&nbsp;Filters (${filters.length})`;
 	} else {
 		removeBtn.classList.remove("btnRed");
 		mobileMenu.classList.remove("mobileMenu_selected");
-		removeBtn.innerHTML = `<i class="bi bi-x-square"></i> Filters`;
+		removeBtn.innerHTML = `<i class="bi bi-x-square"></i>&nbsp;Filters`;
 	}
 }
 
