@@ -1,5 +1,6 @@
 [
 	{
+		"trainerId": "18000020171",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -18,7 +19,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-09-03",
+		"releaseDate": 1599112800,
+		"version": "2.0.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -33,7 +35,8 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -41,10 +44,11 @@
 			"MoveTypeEggRoleB-Grass",
 			"MoveTypeEggRoleC-Grass"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0003_00_fushigibana"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0003_00_fushigibana"
 	},
 	{
+		"trainerId": "18000020181",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -63,7 +67,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-09-03",
+		"releaseDate": 1599112800,
+		"version": "2.0.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -78,7 +83,8 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -86,10 +92,11 @@
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0006_00_lizardon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0006_00_lizardon"
 	},
 	{
+		"trainerId": "18000020191",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -108,7 +115,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-09-03",
+		"releaseDate": 1599112800,
+		"version": "2.0.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -123,19 +131,21 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"Weather",
+			"Weather: Rainy",
 			"MoveTypeEggRoleA-Water",
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0009_00_kamex"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0009_00_kamex"
 	},
 	{
+		"trainerId": "18000020951",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -154,7 +164,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2024-05-27",
+		"releaseDate": 1716789600,
+		"version": "2.44.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -169,7 +180,8 @@
 		"themes": [
 			"Bug",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -177,10 +189,11 @@
 			"MoveTypeEggRoleB-Bug",
 			"MoveTypeEggRoleC-Bug"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0012_00_butterfree"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0012_00_butterfree"
 	},
 	{
+		"trainerId": "18000020051",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -199,7 +212,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-07-20",
+		"releaseDate": 1595224800,
+		"version": "1.11.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -214,18 +228,23 @@
 		"themes": [
 			"Bug",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Poison,Bug",
+			"MoveTypeEggRoleA-Poison",
+			"MoveTypeEggRoleA-Bug",
 			"MoveTypeEggRoleB-Bug",
-			"MoveTypeEggRoleC-Bug"
+			"MoveTypeEggRoleB-Poison",
+			"MoveTypeEggRoleC-Bug",
+			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0015_00_spear"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0015_00_spear"
 	},
 	{
+		"trainerId": "18000020691",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -244,7 +263,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-04-08",
+		"releaseDate": 1680933600,
+		"version": "2.31.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -259,7 +279,8 @@
 		"themes": [
 			"Flying",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -267,10 +288,11 @@
 			"MoveTypeEggRoleB-Flying",
 			"MoveTypeEggRoleC-Flying"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0018_00_pigeot"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0018_00_pigeot"
 	},
 	{
+		"trainerId": "18000020101",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -288,7 +310,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-04-27",
+		"releaseDate": 1587967200,
+		"version": "1.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -303,7 +326,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -311,10 +335,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0020_00_ratta"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0020_00_ratta"
 	},
 	{
+		"trainerId": "18000020551",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -332,7 +357,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-08-03",
+		"releaseDate": 1627970400,
+		"version": "2.11.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -347,7 +373,8 @@
 		"themes": [
 			"Flying",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -355,10 +382,11 @@
 			"MoveTypeEggRoleB-Flying",
 			"MoveTypeEggRoleC-Flying"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0022_00_onidrill"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0022_00_onidrill"
 	},
 	{
+		"trainerId": "18000020341",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -376,7 +404,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-10-25",
+		"releaseDate": 1635141600,
+		"version": "2.13.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -391,7 +420,8 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -399,10 +429,11 @@
 			"MoveTypeEggRoleB-Poison",
 			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0024_00_arbok"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0024_00_arbok"
 	},
 	{
+		"trainerId": "18000020371",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -421,7 +452,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-01-07",
+		"releaseDate": 1609999200,
+		"version": "2.4.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -436,18 +468,21 @@
 		"themes": [
 			"Electric",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleA-Electric",
 			"MoveTypeEggRoleB-Electric",
-			"MoveTypeEggRoleC-Normal,Electric"
+			"MoveTypeEggRoleC-Normal",
+			"MoveTypeEggRoleC-Electric"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0026_00_raichu"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0026_00_raichu"
 	},
 	{
+		"trainerId": "18000020511",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -465,7 +500,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-07-12",
+		"releaseDate": 1626069600,
+		"version": "2.10.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -480,7 +516,8 @@
 		"themes": [
 			"Ground",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -488,10 +525,11 @@
 			"MoveTypeEggRoleB-Ground",
 			"MoveTypeEggRoleC-Ground"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0028_00_sandpan"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0028_00_sandpan"
 	},
 	{
+		"trainerId": "18000020121",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -510,7 +548,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-04-27",
+		"releaseDate": 1587967200,
+		"version": "1.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -525,7 +564,8 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -533,10 +573,11 @@
 			"MoveTypeEggRoleB-Poison",
 			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0031_00_nidoqueen"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0031_00_nidoqueen"
 	},
 	{
+		"trainerId": "18000020701",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -555,7 +596,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-04-08",
+		"releaseDate": 1680933600,
+		"version": "2.31.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -570,7 +612,8 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -578,10 +621,11 @@
 			"MoveTypeEggRoleB-Poison",
 			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0034_00_00_nidoking"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0034_00_00_nidoking"
 	},
 	{
+		"trainerId": "18000020411",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -600,7 +644,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-04-25",
+		"releaseDate": 1619330400,
+		"version": "2.7.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -615,7 +660,8 @@
 		"themes": [
 			"Fairy",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -623,10 +669,11 @@
 			"MoveTypeEggRoleB-Fairy",
 			"MoveTypeEggRoleC-Fairy"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0036_00_pixy"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0036_00_pixy"
 	},
 	{
+		"trainerId": "18000020441",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -644,7 +691,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-05-20",
+		"releaseDate": 1621490400,
+		"version": "2.8.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -659,19 +707,21 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"Weather",
+			"Weather: Sunny",
 			"MoveTypeEggRoleA-Fire",
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0038_00_kyukon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0038_00_kyukon"
 	},
 	{
+		"trainerId": "18000020421",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -690,7 +740,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-03-25",
+		"releaseDate": 1616652000,
+		"version": "2.6.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -705,7 +756,8 @@
 		"themes": [
 			"Fairy",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -713,10 +765,11 @@
 			"MoveTypeEggRoleB-Fairy",
 			"MoveTypeEggRoleC-Fairy"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0040_00_pukurin"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0040_00_pukurin"
 	},
 	{
+		"trainerId": "18000020081",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -734,7 +787,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-04-27",
+		"releaseDate": 1587967200,
+		"version": "1.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -749,18 +803,23 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Poison,Flying",
-			"MoveTypeEggRoleB-Poison,Flying",
-			"MoveTypeEggRoleC-Poison,Flying"
+			"MoveTypeEggRoleA-Poison",
+			"MoveTypeEggRoleA-Flying",
+			"MoveTypeEggRoleB-Poison",
+			"MoveTypeEggRoleB-Flying",
+			"MoveTypeEggRoleC-Poison",
+			"MoveTypeEggRoleC-Flying"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0042_00_golbat"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0042_00_golbat"
 	},
 	{
+		"trainerId": "18000020661",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -779,7 +838,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-01-06",
+		"releaseDate": 1672984800,
+		"version": "2.28.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -794,18 +854,22 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Grass,Poison",
+			"MoveTypeEggRoleA-Grass",
+			"MoveTypeEggRoleA-Poison",
 			"MoveTypeEggRoleB-Grass",
-			"MoveTypeEggRoleC-Grass,Bug"
+			"MoveTypeEggRoleC-Grass",
+			"MoveTypeEggRoleC-Bug"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0045_00_ruffresia"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0045_00_ruffresia"
 	},
 	{
+		"trainerId": "18000020361",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -823,7 +887,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-11-15",
+		"releaseDate": 1636956000,
+		"version": "2.14.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -838,7 +903,8 @@
 		"themes": [
 			"Bug",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -846,10 +912,11 @@
 			"MoveTypeEggRoleB-Bug",
 			"MoveTypeEggRoleC-Bug"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0047_00_parasect"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0047_00_parasect"
 	},
 	{
+		"trainerId": "18000020031",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -867,7 +934,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-07-20",
+		"releaseDate": 1595224800,
+		"version": "1.11.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -882,18 +950,22 @@
 		"themes": [
 			"Bug",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Psychic,Bug",
+			"MoveTypeEggRoleA-Psychic",
+			"MoveTypeEggRoleA-Bug",
 			"MoveTypeEggRoleB-Bug",
-			"MoveTypeEggRoleC-Psychic,Bug"
+			"MoveTypeEggRoleC-Psychic",
+			"MoveTypeEggRoleC-Bug"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0049_00_morphon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0049_00_morphon"
 	},
 	{
+		"trainerId": "18000020751",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -904,14 +976,15 @@
 			"Diglett"
 		],
 		"pokemonType": "Ground",
-		"pokemonWeak": "Water",
+		"pokemonWeak": "Ice",
 		"syncPairRole": "Strike (Physical),Tech,Support",
 		"syncPairRoleEX": "",
 		"syncPairEXPose": false,
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-10-27",
+		"releaseDate": 1698386400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -926,7 +999,8 @@
 		"themes": [
 			"Ground",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -934,10 +1008,11 @@
 			"MoveTypeEggRoleB-Ground",
 			"MoveTypeEggRoleC-Ground"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0051_00_dugtrio"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0051_00_dugtrio"
 	},
 	{
+		"trainerId": "18000020071",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -955,7 +1030,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-04-27",
+		"releaseDate": 1587967200,
+		"version": "1.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -970,7 +1046,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -978,10 +1055,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0053_00_persian"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0053_00_persian"
 	},
 	{
+		"trainerId": "18000020671",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -989,8 +1067,8 @@
 		"pokemonName": "Persian",
 		"pokemonGender": "",
 		"pokemonForm": [
-			"Alolan Form",
-			"Meowth"
+			"Meowth",
+			"Regional Form"
 		],
 		"pokemonType": "Dark",
 		"pokemonWeak": "Fighting",
@@ -1000,7 +1078,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-02-22",
+		"releaseDate": 1677045600,
+		"version": "2.29.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1015,18 +1094,22 @@
 		"themes": [
 			"Dark",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Normal,Dark",
+			"MoveTypeEggRoleA-Normal",
+			"MoveTypeEggRoleA-Dark",
 			"MoveTypeEggRoleB-Dark",
-			"MoveTypeEggRoleC-Normal,Dark"
+			"MoveTypeEggRoleC-Normal",
+			"MoveTypeEggRoleC-Dark"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0053_61_apersian"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0053_61_apersian"
 	},
 	{
+		"trainerId": "18000020931",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1044,7 +1127,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2024-03-27",
+		"releaseDate": 1711519200,
+		"version": "2.43.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1059,7 +1143,8 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1067,10 +1152,11 @@
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0055_00_golduck"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0055_00_golduck"
 	},
 	{
+		"trainerId": "18000020281",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1088,7 +1174,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-10-22",
+		"releaseDate": 1603346400,
+		"version": "2.1.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1103,7 +1190,8 @@
 		"themes": [
 			"Fighting",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1111,10 +1199,11 @@
 			"MoveTypeEggRoleB-Fighting",
 			"MoveTypeEggRoleC-Fighting"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0057_00_okorizaru"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0057_00_okorizaru"
 	},
 	{
+		"trainerId": "18000020201",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1132,7 +1221,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-09-03",
+		"releaseDate": 1599112800,
+		"version": "2.0.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1147,7 +1237,8 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1155,10 +1246,11 @@
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0059_00_windie"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0059_00_windie"
 	},
 	{
+		"trainerId": "18000020221",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1177,7 +1269,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-11-05",
+		"releaseDate": 1604556000,
+		"version": "2.2.5",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1192,7 +1285,8 @@
 		"themes": [
 			"Psychic",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1200,10 +1294,11 @@
 			"MoveTypeEggRoleB-Psychic",
 			"MoveTypeEggRoleC-Psychic"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0065_00_foodin"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0065_00_foodin"
 	},
 	{
+		"trainerId": "18000020291",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1222,7 +1317,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-10-22",
+		"releaseDate": 1603346400,
+		"version": "2.1.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1237,7 +1333,8 @@
 		"themes": [
 			"Fighting",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1245,10 +1342,11 @@
 			"MoveTypeEggRoleB-Fighting",
 			"MoveTypeEggRoleC-Fighting"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0068_00_kairiky"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0068_00_kairiky"
 	},
 	{
+		"trainerId": "18000020111",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1267,7 +1365,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-04-27",
+		"releaseDate": 1587967200,
+		"version": "1.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1282,7 +1381,8 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1290,10 +1390,11 @@
 			"MoveTypeEggRoleB-Grass",
 			"MoveTypeEggRoleC-Grass"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0071_00_utsubot"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0071_00_utsubot"
 	},
 	{
+		"trainerId": "18000020991",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1311,7 +1412,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2025-01-12",
+		"releaseDate": 1736661600,
+		"version": "2.52.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1326,7 +1428,8 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1334,10 +1437,11 @@
 			"MoveTypeEggRoleB-Poison",
 			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0073_00_dokukurage"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0073_00_dokukurage"
 	},
 	{
+		"trainerId": "18000020161",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1356,7 +1460,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-08-11",
+		"releaseDate": 1597125600,
+		"version": "1.12.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1371,7 +1476,8 @@
 		"themes": [
 			"Rock",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1379,10 +1485,11 @@
 			"MoveTypeEggRoleB-Rock",
 			"MoveTypeEggRoleC-Rock"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0076_00_golonya"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0076_00_golonya"
 	},
 	{
+		"trainerId": "18000020451",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1400,7 +1507,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-03-20",
+		"releaseDate": 1616220000,
+		"version": "2.6.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1415,7 +1523,8 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1423,10 +1532,11 @@
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0078_00_gallop"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0078_00_gallop"
 	},
 	{
+		"trainerId": "18000020712",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1444,7 +1554,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-08-07",
+		"releaseDate": 1691388000,
+		"version": "2.35.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1459,7 +1570,8 @@
 		"themes": [
 			"Psychic",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1467,10 +1579,11 @@
 			"MoveTypeEggRoleB-Psychic",
 			"MoveTypeEggRoleC-Psychic"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0080_00_yadoran"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0080_00_yadoran"
 	},
 	{
+		"trainerId": "18000020391",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1488,7 +1601,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-01-07",
+		"releaseDate": 1609999200,
+		"version": "2.4.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1503,7 +1617,8 @@
 		"themes": [
 			"Steel",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1511,10 +1626,11 @@
 			"MoveTypeEggRoleB-Steel",
 			"MoveTypeEggRoleC-Steel"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0082_00_rarecoil"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0082_00_rarecoil"
 	},
 	{
+		"trainerId": "18000020541",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1530,7 +1646,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-08-03",
+		"releaseDate": 1627970400,
+		"version": "2.11.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1545,7 +1662,8 @@
 		"themes": [
 			"Flying",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1553,10 +1671,11 @@
 			"MoveTypeEggRoleB-Flying",
 			"MoveTypeEggRoleC-Flying"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0083_00_kamonegi"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0083_00_kamonegi"
 	},
 	{
+		"trainerId": "18000020271",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1574,7 +1693,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-10-22",
+		"releaseDate": 1603346400,
+		"version": "2.1.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1589,7 +1709,8 @@
 		"themes": [
 			"Ice",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1597,10 +1718,11 @@
 			"MoveTypeEggRoleB-Ice",
 			"MoveTypeEggRoleC-Ice"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0087_00_jugon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0087_00_jugon"
 	},
 	{
+		"trainerId": "18000020241",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1618,7 +1740,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-11-05",
+		"releaseDate": 1604556000,
+		"version": "2.2.5",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1633,18 +1756,21 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleA-Poison",
-			"MoveTypeEggRoleB-Normal,Poison",
+			"MoveTypeEggRoleB-Normal",
+			"MoveTypeEggRoleB-Poison",
 			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0089_00_betbeton"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0089_00_betbeton"
 	},
 	{
+		"trainerId": "18000020591",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1662,7 +1788,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-02-07",
+		"releaseDate": 1644213600,
+		"version": "2.17.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1677,18 +1804,21 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Water,Ice",
+			"MoveTypeEggRoleA-Water",
+			"MoveTypeEggRoleA-Ice",
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0091_00_parshen"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0091_00_parshen"
 	},
 	{
+		"trainerId": "18000020331",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1707,7 +1837,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-10-25",
+		"releaseDate": 1635141600,
+		"version": "2.13.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1722,7 +1853,8 @@
 		"themes": [
 			"Ghost",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1730,10 +1862,11 @@
 			"MoveTypeEggRoleB-Ghost",
 			"MoveTypeEggRoleC-Ghost"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0094_00_gangar"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0094_00_gangar"
 	},
 	{
+		"trainerId": "18000020151",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1749,7 +1882,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-08-11",
+		"releaseDate": 1597125600,
+		"version": "1.12.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1764,7 +1898,8 @@
 		"themes": [
 			"Rock",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1772,10 +1907,11 @@
 			"MoveTypeEggRoleB-Rock",
 			"MoveTypeEggRoleC-Rock"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0095_00_iwark"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0095_00_iwark"
 	},
 	{
+		"trainerId": "18000020941",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1793,7 +1929,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2024-03-27",
+		"releaseDate": 1711519200,
+		"version": "2.43.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1808,7 +1945,8 @@
 		"themes": [
 			"Psychic",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1816,10 +1954,11 @@
 			"MoveTypeEggRoleB-Psychic",
 			"MoveTypeEggRoleC-Psychic"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0097_00_sleeper"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0097_00_sleeper"
 	},
 	{
+		"trainerId": "18000020401",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1837,7 +1976,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-01-07",
+		"releaseDate": 1609999200,
+		"version": "2.4.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1852,7 +1992,8 @@
 		"themes": [
 			"Electric",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1860,10 +2001,11 @@
 			"MoveTypeEggRoleB-Electric",
 			"MoveTypeEggRoleC-Electric"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0101_00_marumine"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0101_00_marumine"
 	},
 	{
+		"trainerId": "18000020231",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1881,7 +2023,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-11-05",
+		"releaseDate": 1604556000,
+		"version": "2.2.5",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1896,18 +2039,22 @@
 		"themes": [
 			"Psychic",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Grass,Psychic",
+			"MoveTypeEggRoleA-Grass",
+			"MoveTypeEggRoleA-Psychic",
 			"MoveTypeEggRoleB-Psychic",
-			"MoveTypeEggRoleC-Grass,Psychic"
+			"MoveTypeEggRoleC-Grass",
+			"MoveTypeEggRoleC-Psychic"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0103_00_nassy"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0103_00_nassy"
 	},
 	{
+		"trainerId": "18000020501",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1925,7 +2072,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-07-12",
+		"releaseDate": 1626069600,
+		"version": "2.10.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1940,7 +2088,8 @@
 		"themes": [
 			"Ground",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -1948,10 +2097,11 @@
 			"MoveTypeEggRoleB-Ground",
 			"MoveTypeEggRoleC-Ground"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0105_00_garagara"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0105_00_garagara"
 	},
 	{
+		"trainerId": "18000040631",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -1969,7 +2119,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-07-16",
+		"releaseDate": 1657951200,
+		"version": "2.22.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -1980,16 +2131,18 @@
 		"themes": [
 			"Fighting",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleA-Fighting"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0106_00_sawamular"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0106_00_sawamular"
 	},
 	{
+		"trainerId": "18000020631",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2007,7 +2160,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-07-16",
+		"releaseDate": 1657951200,
+		"version": "2.22.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2018,16 +2172,18 @@
 		"themes": [
 			"Fighting",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleC-Fighting"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0107_00_ebiwalar"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0107_00_ebiwalar"
 	},
 	{
+		"trainerId": "18000020301",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2043,7 +2199,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-12-02",
+		"releaseDate": 1606888800,
+		"version": "2.3.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2058,7 +2215,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2066,10 +2224,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0108_00_beroringa"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0108_00_beroringa"
 	},
 	{
+		"trainerId": "18000020351",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2087,7 +2246,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-10-25",
+		"releaseDate": 1635141600,
+		"version": "2.13.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2102,7 +2262,8 @@
 		"themes": [
 			"Poison",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2110,10 +2271,11 @@
 			"MoveTypeEggRoleB-Poison",
 			"MoveTypeEggRoleC-Poison"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0110_00_matadogas"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0110_00_matadogas"
 	},
 	{
+		"trainerId": "18000020971",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2131,7 +2293,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2024-07-26",
+		"releaseDate": 1721973600,
+		"version": "2.46.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2146,7 +2309,8 @@
 		"themes": [
 			"Ground",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2154,10 +2318,11 @@
 			"MoveTypeEggRoleB-Ground",
 			"MoveTypeEggRoleC-Ground"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0112_00_sidon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0112_00_sidon"
 	},
 	{
+		"trainerId": "18000020611",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2175,7 +2340,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-03-10",
+		"releaseDate": 1646892000,
+		"version": "2.18.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2190,7 +2356,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2198,10 +2365,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0113_00_lucky"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0113_00_lucky"
 	},
 	{
+		"trainerId": "18000020481",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2217,7 +2385,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-06-21",
+		"releaseDate": 1624255200,
+		"version": "2.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2232,7 +2401,8 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2240,10 +2410,11 @@
 			"MoveTypeEggRoleB-Grass",
 			"MoveTypeEggRoleC-Grass"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0114_00_monjara"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0114_00_monjara"
 	},
 	{
+		"trainerId": "18000020251",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2259,7 +2430,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-10-07",
+		"releaseDate": 1602050400,
+		"version": "2.1.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2274,7 +2446,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2282,10 +2455,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0115_00_garura"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0115_00_garura"
 	},
 	{
+		"trainerId": "18000020581",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2303,7 +2477,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-02-07",
+		"releaseDate": 1644213600,
+		"version": "2.17.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2318,7 +2493,8 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2326,10 +2502,11 @@
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0117_00_seadra"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0117_00_seadra"
 	},
 	{
+		"trainerId": "18000020216",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2347,7 +2524,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-09-03",
+		"releaseDate": 1599112800,
+		"version": "2.0.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2362,7 +2540,8 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2370,10 +2549,11 @@
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0119_00_azumao"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0119_00_azumao"
 	},
 	{
+		"trainerId": "18000020571",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2391,7 +2571,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-09-03",
+		"releaseDate": 1630648800,
+		"version": "2.12.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2406,7 +2587,8 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2414,10 +2596,11 @@
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0121_00_starmie"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0121_00_starmie"
 	},
 	{
+		"trainerId": "18000020011",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2433,7 +2616,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-07-20",
+		"releaseDate": 1595224800,
+		"version": "1.11.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2448,7 +2632,8 @@
 		"themes": [
 			"Bug",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2456,10 +2641,11 @@
 			"MoveTypeEggRoleB-Bug",
 			"MoveTypeEggRoleC-Bug"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0123_00_strike"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0123_00_strike"
 	},
 	{
+		"trainerId": "18000020651",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2477,7 +2663,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-10-07",
+		"releaseDate": 1665122400,
+		"version": "2.25.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2492,18 +2679,21 @@
 		"themes": [
 			"Ice",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Weather: Hail",
 			"MoveTypeEggRoleA-Ice",
 			"MoveTypeEggRoleB-Ice",
 			"MoveTypeEggRoleC-Ice"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0124_00_rougela"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0124_00_rougela"
 	},
 	{
+		"trainerId": "18000020381",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2521,7 +2711,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-01-07",
+		"releaseDate": 1609999200,
+		"version": "2.4.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2536,18 +2727,21 @@
 		"themes": [
 			"Electric",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleA-Electric",
-			"MoveTypeEggRoleB-Electric,Fighting",
+			"MoveTypeEggRoleB-Electric",
+			"MoveTypeEggRoleB-Fighting",
 			"MoveTypeEggRoleC-Electric"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0125_00_eleboo"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0125_00_eleboo"
 	},
 	{
+		"trainerId": "18000020461",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2565,7 +2759,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-05-20",
+		"releaseDate": 1621490400,
+		"version": "2.8.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2580,7 +2775,8 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2588,10 +2784,11 @@
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0126_00_boober"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0126_00_boober"
 	},
 	{
+		"trainerId": "18000020021",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2607,7 +2804,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-07-20",
+		"releaseDate": 1595224800,
+		"version": "1.11.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2622,18 +2820,23 @@
 		"themes": [
 			"Bug",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Fighting,Bug",
-			"MoveTypeEggRoleB-Normal,Bug",
-			"MoveTypeEggRoleC-Fighting,Bug"
+			"MoveTypeEggRoleA-Fighting",
+			"MoveTypeEggRoleA-Bug",
+			"MoveTypeEggRoleB-Normal",
+			"MoveTypeEggRoleB-Bug",
+			"MoveTypeEggRoleC-Fighting",
+			"MoveTypeEggRoleC-Bug"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0127_00_kailios"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0127_00_kailios"
 	},
 	{
+		"trainerId": "18000020061",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2649,7 +2852,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-04-27",
+		"releaseDate": 1587967200,
+		"version": "1.9.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2664,18 +2868,22 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleA-Normal",
-			"MoveTypeEggRoleB-Normal,Ice",
-			"MoveTypeEggRoleC-Normal,Electric"
+			"MoveTypeEggRoleB-Normal",
+			"MoveTypeEggRoleB-Ice",
+			"MoveTypeEggRoleC-Normal",
+			"MoveTypeEggRoleC-Electric"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0128_00_kentauros"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0128_00_kentauros"
 	},
 	{
+		"trainerId": "18000020621",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2693,7 +2901,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-05-05",
+		"releaseDate": 1651730400,
+		"version": "2.20.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2708,19 +2917,21 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"Weather",
+			"Weather: Rainy",
 			"MoveTypeEggRoleA-Water",
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0130_00_gyarados"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0130_00_gyarados"
 	},
 	{
+		"trainerId": "18000020261",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2736,7 +2947,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-10-22",
+		"releaseDate": 1603346400,
+		"version": "2.1.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2751,26 +2963,30 @@
 		"themes": [
 			"Ice",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"Weather",
+			"Weather: Hail",
 			"MoveTypeEggRoleA-Ice",
 			"MoveTypeEggRoleB-Ice",
 			"MoveTypeEggRoleC-Ice"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0131_00_laplace"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0131_00_laplace"
 	},
 	{
+		"trainerId": "18000030761",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0134",
 		"pokemonName": "Vaporeon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Water",
 		"pokemonWeak": "Grass",
 		"syncPairRole": "Tech",
@@ -2779,7 +2995,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2790,23 +3007,28 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Weather: Rainy",
 			"MoveTypeEggRoleB-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0134_00_showers"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0134_00_showers"
 	},
 	{
+		"trainerId": "18000030771",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0135",
 		"pokemonName": "Jolteon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Electric",
 		"pokemonWeak": "Ground",
 		"syncPairRole": "Tech",
@@ -2815,7 +3037,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2826,23 +3049,28 @@
 		"themes": [
 			"Electric",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Terrain: Electric",
 			"MoveTypeEggRoleB-Electric"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0135_00_thunders"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0135_00_thunders"
 	},
 	{
+		"trainerId": "18000030781",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0136",
 		"pokemonName": "Flareon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Fire",
 		"pokemonWeak": "Water",
 		"syncPairRole": "Tech",
@@ -2851,7 +3079,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2862,16 +3091,19 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Weather: Sunny",
 			"MoveTypeEggRoleB-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0136_00_booster"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0136_00_booster"
 	},
 	{
+		"trainerId": "18000020431",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2887,7 +3119,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-03-25",
+		"releaseDate": 1616652000,
+		"version": "2.6.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2902,7 +3135,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -2910,10 +3144,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0137_00_porygon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0137_00_porygon"
 	},
 	{
+		"trainerId": "18000020491",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2931,7 +3166,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-07-12",
+		"releaseDate": 1626069600,
+		"version": "2.10.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2946,18 +3182,21 @@
 		"themes": [
 			"Rock",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Water,Rock",
+			"MoveTypeEggRoleA-Water",
+			"MoveTypeEggRoleA-Rock",
 			"MoveTypeEggRoleB-Rock",
 			"MoveTypeEggRoleC-Rock"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0139_00_omstar"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0139_00_omstar"
 	},
 	{
+		"trainerId": "18000020141",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -2975,7 +3214,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-08-11",
+		"releaseDate": 1597125600,
+		"version": "1.12.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -2990,19 +3230,21 @@
 		"themes": [
 			"Rock",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"Weather",
+			"Weather: Sandstorm",
 			"MoveTypeEggRoleA-Rock",
 			"MoveTypeEggRoleB-Rock",
 			"MoveTypeEggRoleC-Rock"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0141_00_kabutops"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0141_00_kabutops"
 	},
 	{
+		"trainerId": "18000020131",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3018,7 +3260,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2020-08-11",
+		"releaseDate": 1597125600,
+		"version": "1.12.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3033,7 +3276,8 @@
 		"themes": [
 			"Rock",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3041,10 +3285,11 @@
 			"MoveTypeEggRoleB-Rock",
 			"MoveTypeEggRoleC-Rock"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0142_00_ptera"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0142_00_ptera"
 	},
 	{
+		"trainerId": "18000020601",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3062,7 +3307,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-03-10",
+		"releaseDate": 1646892000,
+		"version": "2.18.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3077,7 +3323,8 @@
 		"themes": [
 			"Normal",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3085,10 +3332,11 @@
 			"MoveTypeEggRoleB-Normal",
 			"MoveTypeEggRoleC-Normal"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0143_00_kabigon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0143_00_kabigon"
 	},
 	{
+		"trainerId": "18000020561",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3107,7 +3355,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2021-09-09",
+		"releaseDate": 1631167200,
+		"version": "2.12.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3122,18 +3371,21 @@
 		"themes": [
 			"Dragon",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Normal,Dragon",
+			"MoveTypeEggRoleA-Normal",
+			"MoveTypeEggRoleA-Dragon",
 			"MoveTypeEggRoleB-Dragon",
 			"MoveTypeEggRoleC-Dragon"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0149_00_kairyu"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0149_00_kairyu"
 	},
 	{
+		"trainerId": "18000021001",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3149,7 +3401,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2025-04-20",
+		"releaseDate": 1745128800,
+		"version": "2.55.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3164,7 +3417,8 @@
 		"themes": [
 			"Fairy",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3172,17 +3426,20 @@
 			"MoveTypeEggRoleB-Fairy",
 			"MoveTypeEggRoleC-Fairy"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0175_00_togepy"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0175_00_togepy"
 	},
 	{
+		"trainerId": "18000030791",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0196",
 		"pokemonName": "Espeon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Psychic",
 		"pokemonWeak": "Dark",
 		"syncPairRole": "Tech",
@@ -3191,7 +3448,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3202,25 +3460,28 @@
 		"themes": [
 			"Psychic",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Psychic",
-			"MoveTypeEggRoleB-Psychic",
-			"MoveTypeEggRoleC-Psychic"
+			"Terrain: Psychic",
+			"MoveTypeEggRoleB-Psychic"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0196_00_eifie"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0196_00_eifie"
 	},
 	{
+		"trainerId": "18000030801",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0197",
 		"pokemonName": "Umbreon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Dark",
 		"pokemonWeak": "Fighting",
 		"syncPairRole": "Tech",
@@ -3229,7 +3490,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3240,18 +3502,19 @@
 		"themes": [
 			"Dark",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
-			"MoveTypeEggRoleA-Dark",
-			"MoveTypeEggRoleB-Dark",
-			"MoveTypeEggRoleC-Dark"
+			"Zone: Dark",
+			"MoveTypeEggRoleB-Dark"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0197_00_blacky"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0197_00_blacky"
 	},
 	{
+		"trainerId": "18000030631",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3269,7 +3532,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2022-07-16",
+		"releaseDate": 1657951200,
+		"version": "2.22.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3280,23 +3544,27 @@
 		"themes": [
 			"Fighting",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
 			"MoveTypeEggRoleB-Fighting"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0237_00_kapoerer"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0237_00_kapoerer"
 	},
 	{
+		"trainerId": "18000030811",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0470",
 		"pokemonName": "Leafeon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Grass",
 		"pokemonWeak": "Ice",
 		"syncPairRole": "Tech",
@@ -3305,7 +3573,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3316,23 +3585,28 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Terrain: Grassy",
 			"MoveTypeEggRoleB-Grass"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0470_00_leafia"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0470_00_leafia"
 	},
 	{
+		"trainerId": "18000030821",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0471",
 		"pokemonName": "Glaceon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Ice",
 		"pokemonWeak": "Fire",
 		"syncPairRole": "Tech",
@@ -3341,7 +3615,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3352,23 +3627,28 @@
 		"themes": [
 			"Ice",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Zone: Ice",
 			"MoveTypeEggRoleB-Ice"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0471_00_glacia"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0471_00_glacia"
 	},
 	{
+		"trainerId": "18000030831",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
 		"pokemonNumber": "0700",
 		"pokemonName": "Sylveon",
 		"pokemonGender": "",
-		"pokemonForm": [],
+		"pokemonForm": [
+			"Eevee"
+		],
 		"pokemonType": "Fairy",
 		"pokemonWeak": "Poison",
 		"syncPairRole": "Tech",
@@ -3377,7 +3657,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-11-21",
+		"releaseDate": 1700546400,
+		"version": "2.38.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3388,16 +3669,19 @@
 		"themes": [
 			"Fairy",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Zone: Fairy",
 			"MoveTypeEggRoleB-Fairy"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0767_00_ninnfi"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0767_00_ninnfi"
 	},
 	{
+		"trainerId": "18000020851",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3413,7 +3697,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-12-27",
+		"releaseDate": 1703656800,
+		"version": "2.40.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3428,7 +3713,8 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3436,10 +3722,11 @@
 			"MoveTypeEggRoleB-Grass",
 			"MoveTypeEggRoleC-Grass"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0810_00_00_sarunori"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0810_00_00_sarunori"
 	},
 	{
+		"trainerId": "18000020841",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3455,7 +3742,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-12-27",
+		"releaseDate": 1703656800,
+		"version": "2.40.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3470,7 +3758,8 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3478,10 +3767,11 @@
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0813_00_00_hibanny"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0813_00_00_hibanny"
 	},
 	{
+		"trainerId": "18000020861",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3497,7 +3787,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-12-27",
+		"releaseDate": 1703656800,
+		"version": "2.40.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3512,7 +3803,8 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3520,10 +3812,11 @@
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0816_00_00_messon"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0816_00_00_messon"
 	},
 	{
+		"trainerId": "18000020681",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3541,7 +3834,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-02-22",
+		"releaseDate": 1677045600,
+		"version": "2.29.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3556,7 +3850,8 @@
 		"themes": [
 			"Steel",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
@@ -3564,10 +3859,11 @@
 			"MoveTypeEggRoleB-Steel",
 			"MoveTypeEggRoleC-Steel"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0863_00_31_nyaiking"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0863_00_31_nyaiking"
 	},
 	{
+		"trainerId": "18000020721",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3583,7 +3879,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-09-12",
+		"releaseDate": 1694498400,
+		"version": "2.36.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3598,18 +3895,22 @@
 		"themes": [
 			"Grass",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Terrain: Grassy",
 			"MoveTypeEggRoleA-Grass",
-			"MoveTypeEggRoleB-Grass,Dark",
+			"MoveTypeEggRoleB-Grass",
+			"MoveTypeEggRoleB-Dark",
 			"MoveTypeEggRoleC-Grass"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0906_00_00_nyahoja"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0906_00_00_nyahoja"
 	},
 	{
+		"trainerId": "18000020731",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3625,7 +3926,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-09-12",
+		"releaseDate": 1694498400,
+		"version": "2.36.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3640,18 +3942,21 @@
 		"themes": [
 			"Fire",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Weather: Sunny",
 			"MoveTypeEggRoleA-Fire",
 			"MoveTypeEggRoleB-Fire",
 			"MoveTypeEggRoleC-Fire"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0909_00_00_hogator"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0909_00_00_hogator"
 	},
 	{
+		"trainerId": "18000020741",
 		"dexNumber": "001",
 		"trainerName": "Player",
 		"trainerAlt": "",
@@ -3667,7 +3972,8 @@
 		"syncPairEXColor": false,
 		"syncPairSuperawakening": false,
 		"syncPairRarity": "1",
-		"releaseDate": "2023-09-12",
+		"releaseDate": 1694498400,
+		"version": "2.36.0",
 		"syncPairAcquisition": "Pokémon Egg",
 		"syncPairRegion": "Pasio",
 		"syncPairIcon": "none",
@@ -3682,15 +3988,17 @@
 		"themes": [
 			"Water",
 			"Main Character",
-			"Pasio"
+			"Pasio",
+			"Egg"
 		],
 		"tags": [
 			"Pokémon Egg",
+			"Weather: Rainy",
 			"MoveTypeEggRoleA-Water",
 			"MoveTypeEggRoleB-Water",
 			"MoveTypeEggRoleC-Water"
 		],
-		"internalTrainerName": "",
-		"internalPokemonName": "pm0912_00_00_kuwassu"
+		"trainerActorId": "",
+		"pokemonActorId": "pm0912_00_00_kuwassu"
 	}
 ]
