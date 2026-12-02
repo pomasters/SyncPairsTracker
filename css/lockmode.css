@@ -1,3 +1,8 @@
+/*-----------------------------------------------------------------------------
+	LOCK MODE (enabled by the lock button): the selection can't be changed
+-----------------------------------------------------------------------------*/
+
+/* buttons that change the selection are greyed out and can't be clicked */
 #selectionBtns,
 #increaseBtns,
 #fullSelection,
@@ -5,30 +10,30 @@
 #invertSelection,
 #increaseSyncStar,
 #increaseSyncLevel,
-#increaseFavorite,
-#editOrderMode,
-#sortByCustom {
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	user-select: none !important;
+#increaseFavorite {
+	pointer-events: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
 	filter: opacity(32%);
 }
 
 #selectionOptions,
 #increaseOptions { display: none; }
 
+/* lock button turned on */
 #lockMode {
-	border-image-source: url("../images/btn5.png") !important;
+	border-image-source: url("../images/btn5.png");
 }
 #lockMode::after {
 	filter: none;
 	background-image: url(../images/lock2.png);
 }
 
+/* the hearts of the cards can't be changed */
 .syncFav {
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	user-select: none !important;
+	pointer-events: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
 }

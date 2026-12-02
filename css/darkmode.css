@@ -1,20 +1,20 @@
-:root{
-	--text: #cbcbcb;
-	--textDark: #424242;
-	--bgLight: #5c5c5c;
-	--bgDark: #404040;
-	--mostDark: #1a1a1a;
-}
+/*-----------------------------------------------------------------------------
+	DARK MODE (enabled by the dark mode button)
+	BASE
+-----------------------------------------------------------------------------*/
 
 body {
 	background-color: black;
 }
 
-
 #main {
 	background-image: url("../images/bg3.png");
 }
 
+
+/*-----------------------------------------------------------------------------
+	LEFT SIDE
+-----------------------------------------------------------------------------*/
 
 #leftSide {
 	background-image: url(../images/bg4.png);
@@ -25,69 +25,111 @@ body {
 }
 
 #leftSide::-webkit-scrollbar-track {
-	background: var(--mostDark);
+	background: var(--dark-bg-darkest);
 }
 
 #leftSide::-webkit-scrollbar-thumb {
-	background: var(--bgDark);
+	background: var(--dark-bg);
 }
 
 #leftSide::-webkit-scrollbar-thumb:hover {
 	background: #808080;
 }
 
-#exportImportZone {
-	background-color: var(--bgDark);
-	color: var(--text);
-}
-
-
+/* news */
 #news ul li {
-	color: var(--text);
+	color: var(--dark-text);
 }
 #news ul li:first-child {
-	color : var(--textDark);
+	color : var(--dark-text-dark);
 }
 
-
+/* search and dates */
 #search,
 #date1, #date2 {
-	color: var(--text);
-	background-color: var(--bgDark);
+	color: var(--dark-text);
+	background-color: var(--dark-bg);
 }
 
 #search::placeholder {
-	color: var(--text);
+	color: var(--dark-text);
 }
 
 #search:focus {
-	border: 2px solid #364656;
+	border: 2px solid var(--dark-border);
 }
 
-#userBtns label { background-color: #364656; }
-#userBtns label:hover { background-color: #5f88a3; }
-#userBtns label:active { background-color: #6a8a9f; }
-#userBtns input:checked + label { background-color: #48697f; }
+
+/*-----------------------------------------------------------------------------
+	BUTTONS
+-----------------------------------------------------------------------------*/
+
+:where(#filters, #options, #sorting) .btn {
+	color: var(--dark-text);
+	border-image-source: url("../images/btn6.png");
+}
+
+:where(#filters, #options, #sorting) .btn:active {
+	color: var(--dark-bg);
+}
+
+/* state colors: they must win over the active color, hence the !important */
+.filterDateEnable { color: var(--dark-muted) !important; }
+
+.selectedFilter {
+	color: var(--dark-bg) !important;
+	border-image-source: url("../images/btn2.png");
+}
+
+
+/*-----------------------------------------------------------------------------
+	BUTTON GROUPS
+-----------------------------------------------------------------------------*/
 
 .buttonGroupTitle,
 .buttonGroupTitle::before,
 .buttonGroupTitle::after {
-	background-color: #364656;
+	background-color: var(--dark-border);
 }
 
-.buttonGroupTitle2,
-.buttonGroupTitle2::before,
-.buttonGroupTitle2::after {
+.subGroupTitle,
+.subGroupTitle::before,
+.subGroupTitle::after {
 	background-color: #444E54;
 }
+
+
+/*-----------------------------------------------------------------------------
+	FILTERS
+-----------------------------------------------------------------------------*/
+
+#userBtns label { background-color: var(--dark-border); }
+#userBtns label:hover { background-color: #5f88a3; }
+#userBtns label:active { background-color: #6a8a9f; }
+#userBtns input:checked + label { background-color: #48697f; }
+
+
+/*-----------------------------------------------------------------------------
+	OPTIONS BAR
+-----------------------------------------------------------------------------*/
 
 #options {
 	background-image: url("../images/bg4.png");
 }
 
 .optionsSticky {
-	border-bottom: 3px solid #364656;
+	border-bottom: 3px solid var(--dark-border);
 }
+
+#lockMode::after,
+#viewMode::after {
+	filter: saturate(12) grayscale(1);
+}
+
+
+/*-----------------------------------------------------------------------------
+	OPTION PANELS
+-----------------------------------------------------------------------------*/
 
 #selectionOptions,
 #increaseOptions,
@@ -97,47 +139,26 @@ body {
 	background-color: rgb(54 70 86 / 60%);
 }
 
-#filters .btn,
-#options .btn,
-#sorting .btn {
-	color: var(--text);
-	border-image-source: url("../images/btn6.png");
-}
-
-.filterDateEnable { color: #585858 !important; }
 .checkboxOption,
-#separateByDateOptions {	color: var(--text); }
+#separateByDateOptions {	color: var(--dark-text); }
 
-#filters .btn:active,
-#options .btn:active,
-#sorting .btn:active {
-	color: var(--bgDark);
-}
-
-#lockMode::after,
-#viewMode::after {
-	filter: saturate(12) grayscale(1);
-}
-
-.selectedFilter,
-.selectedOption {
-	color: var(--bgDark) !important;
-	border-image-source: url("../images/btn2.png");
+#exportImportZone {
+	background-color: var(--dark-bg);
+	color: var(--dark-text);
 }
 
 
-#linkTool {
-	color: var(--text);
-}
+/*-----------------------------------------------------------------------------
+	LEFT SIDE: footer
+-----------------------------------------------------------------------------*/
 
 #credits {
-	color: var(--text);
+	color: var(--dark-text);
 }
 
 #credits a {
 	color: var(--blue2);
 }
-
 
 #btnDarkMode {
 	background-image: url("../images/darkmode.png");
@@ -147,6 +168,10 @@ body {
 }
 
 
+/*-----------------------------------------------------------------------------
+	RIGHT SIDE
+-----------------------------------------------------------------------------*/
+
 #rightSide {
 	background-image: url(../images/bg3.png);
 }
@@ -154,28 +179,23 @@ body {
 .counter,
 .counter::before,
 .counter::after {
-	background-color: var(--mostDark);
+	background-color: var(--dark-bg-darkest);
 }
 
 #filtersUsed {
-	color: var(--text);
+	color: var(--dark-text);
 }
 
 #filtersUsed span,
 .separator span {
-	color: var(--text);
+	color: var(--dark-text);
 	background-color: rgb(12 12 12 / 42%);
 }
 
-.separator::before,
-.separator::after {
-	background-color: #404040;
-}
 
-.item {
-	filter: drop-shadow(1px 3px 0px rgb(171 205 239 / 20%));
-}
-
+/*-----------------------------------------------------------------------------
+	SYNC PAIRS
+-----------------------------------------------------------------------------*/
 
 #syncPairs, #items {
 	background-color: rgb(12 12 12 / 42%);
@@ -189,9 +209,9 @@ body {
 }
 
 .selected .syncFav:hover {
-	border-color: var(--bgLight);
-	background-color: var(--bgLight);
-	background-image: url(../images/bg3.png) !important;
+	border-color: var(--dark-bg-light);
+	background-color: var(--dark-bg-light);
+	background-image: url(../images/bg3.png);
 }
 
 .selected .syncFav:hover img {
@@ -207,42 +227,82 @@ body {
 	filter: drop-shadow(1px 3px 0px #383838);
 }
 
+
+/*-----------------------------------------------------------------------------
+	SYNC PAIRS: info tooltip
+-----------------------------------------------------------------------------*/
+
 .syncInfos {
 	color: #bfbfbf;
-	border-color: var(--bgLight);
-	background-color: var(--bgLight);
+	border-color: var(--dark-bg-light);
+	background-color: var(--dark-bg-light);
 	background-image: url(../images/bg3.png);
 }
 
-.infoDexNum {
+.syncInfos > .infoDexNum {
 	color: white;
-	border-color: var(--bgLight);
-	background-color: var(--bgLight);
+	border-color: var(--dark-bg-light);
+	background-color: var(--dark-bg-light);
 }
 
-.infoPokemonNum {
-	border-color: var(--bgLight);
+.syncInfos > .infoPokemonNum {
+	border-color: var(--dark-bg-light);
 }
 
+
+/*-----------------------------------------------------------------------------
+	SEPARATORS
+-----------------------------------------------------------------------------*/
+
+.separator::before,
+.separator::after {
+	background-color: var(--dark-bg);
+}
+
+
+/*-----------------------------------------------------------------------------
+	ITEMS
+-----------------------------------------------------------------------------*/
+
+.item {
+	filter: drop-shadow(1px 3px 0px rgb(171 205 239 / 20%));
+}
+
+
+/*-----------------------------------------------------------------------------
+	LINK TOOL AND SCREENSHOT
+-----------------------------------------------------------------------------*/
+
+#linkTool {
+	color: var(--dark-text);
+}
 
 #screenshot {
-	color: var(--text);
+	color: var(--dark-text);
 }
 
 #screenshot canvas,
 #screenshot img {
-	border-color: var(--text);
+	border-color: var(--dark-text);
 }
 
+
+/*-----------------------------------------------------------------------------
+	MOBILE MENU
+-----------------------------------------------------------------------------*/
 
 #mobileMenu .btn:hover,
 .mobileMenu_selected {
-	border-color: #585858;
-	background: linear-gradient(#4c4c4c, var(--bgDark));
-	color: var(--text);
+	border-color: var(--dark-muted);
+	background: linear-gradient(#4c4c4c, var(--dark-bg));
+	color: var(--dark-text);
 	box-shadow: 1px 1px 3px #000000;
 }
 
+
+/*-----------------------------------------------------------------------------
+	SMALL SCREENS: back to the light colors
+-----------------------------------------------------------------------------*/
 
 @media only screen and (max-width: 1024px) {
 
@@ -251,7 +311,7 @@ body {
 	}
 
 	#news ul li:first-child {
-		color: #8aadbb;
+		color: var(--blue-light);
 	}
 
 	#selectionOptions, #increaseOptions, #visibilityOptions, #exportImportDiv, #sorting {
@@ -266,7 +326,7 @@ body {
 		background-color: white;
 		color: black;
 	}
-	
+
 	#lockMode::after,
 	#viewMode::after {
 		filter: none;
@@ -276,20 +336,21 @@ body {
 		color: var(--blue1);
 	}
 
-	#filters .btn, #options .btn, #sorting .btn {
+	:where(#filters, #options, #sorting) .btn {
 		color: var(--blue1);
 		border-image-source: url("../images/btn1.png");
 	}
 
-	#userBtns label { background-color: #48899a; }
-	#userBtns label:hover { background-color: #7ba7b5; }
-	#userBtns label:active { background-color: #4a7b8b; }
+	#userBtns label { background-color: var(--blue2); }
+	#userBtns label:hover { background-color: var(--blue-hover); }
+	#userBtns label:active { background-color: var(--blue-active); }
 	#userBtns input:checked + label { background-color: #055c73; }
 
 	.buttonGroupTitle, .buttonGroupTitle::before, .buttonGroupTitle::after,
-	.buttonGroupTitle2, .buttonGroupTitle2::before, .buttonGroupTitle2::after {
+	.subGroupTitle, .subGroupTitle::before, .subGroupTitle::after {
 		background-color: var(--blue2);
 	}
+	/* !important: must win over "#mobileMenu .btn:hover" above */
 	.mobileMenu_selected {
 		color: var(--blue1) !important;
 	}
@@ -298,6 +359,6 @@ body {
 		color: var(--blue1);
 	}
 	#credits a {
-		color: #103742;
+		color: var(--link);
 	}
 }

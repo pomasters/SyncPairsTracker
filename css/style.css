@@ -1,25 +1,63 @@
+/*-----------------------------------------------------------------------------
+	VARIABLES (shared by all the css files)
+-----------------------------------------------------------------------------*/
+
+:root {
+	/* font */
+	--font-main: "kenya-SouthSide", "kenya-NewRodinProN-B", "Tahoma";
+
+	/* colors */
+	--blue1: #32788C;
+	--blue2: #48899A;
+	--blue3: #82AEB5;
+	--blue-outline: #398093;
+	--blue-light: #8aadbb;
+	--blue-hover: #7ba7b5;
+	--blue-active: #4a7b8b;
+	--link: #103742;
+	--sky: 150 200 220;          /* used as rgb(var(--sky) / opacity) */
+	--shadow: #00000096;
+
+	/* text of the colored buttons */
+	--text-yellow: #7a7710;
+	--text-blue: #325fb3;
+	--text-red: #7a1010;
+
+	/* dark mode */
+	--dark-text: #cbcbcb;
+	--dark-text-dark: #424242;
+	--dark-bg-light: #5c5c5c;
+	--dark-bg: #404040;
+	--dark-bg-darkest: #1a1a1a;
+	--dark-border: #364656;
+	--dark-muted: #585858;
+}
+
+
+/*-----------------------------------------------------------------------------
+	FONTS
+-----------------------------------------------------------------------------*/
+
 @font-face {
 	font-family: "kenya-SouthSide";
 	font-weight: bold;
 	src: url("kenya-SouthSide.otf") format("opentype");
+	font-display: swap;
 }
 
 @font-face {
 	font-family: "kenya-NewRodinProN-B";
 	font-weight: bold;
 	src: url("kenya-NewRodinProN-B.otf") format("opentype");
+	font-display: swap;
 }
 
 
-:root{
-	--blue1: #32788C;
-	--blue2: #48899A;
-	--blue3: #82AEB5;
-}
-
+/*-----------------------------------------------------------------------------
+	BASE
+-----------------------------------------------------------------------------*/
 
 * { box-sizing: border-box; }
-
 
 html { scroll-behavior:smooth; }
 
@@ -31,11 +69,10 @@ body {
 
 input:focus { outline: 0; }
 
-
 #main {
 	background-image: url("../images/bg.png");
 	background-attachment: fixed;
-	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B", "Tahoma";
+	font-family: var(--font-main);
 	font-size: 14px;
 	width: 80%;
 	margin: auto;
@@ -44,6 +81,54 @@ input:focus { outline: 0; }
 	height: fit-content;
 }
 
+
+/*-----------------------------------------------------------------------------
+	LEFT SIDE: layout
+-----------------------------------------------------------------------------*/
+
+#leftSide {
+	background-image: url("../images/bg2.png");
+	background-attachment: fixed;
+	text-align: center;
+	padding: 0 20px 20px;
+	width: 25%;
+	z-index: 10;
+	margin: 0 auto;
+	position: fixed;
+	height: 100vh;
+	overflow: auto;
+}
+
+#leftSide::-webkit-scrollbar {
+	width: 12px;
+}
+
+#leftSide::-webkit-scrollbar-track {
+	background: #f0f0f0; 
+}
+
+#leftSide::-webkit-scrollbar-thumb {
+	background: var(--blue2); 
+}
+
+#leftSide::-webkit-scrollbar-thumb:hover {
+	background: var(--blue1); 
+}
+
+#leftSideTop,
+#leftSideBottom {
+	display: none;
+}
+
+#leftSide a {
+	color: var(--link);
+	text-decoration: none;
+}
+
+
+/*-----------------------------------------------------------------------------
+	LEFT SIDE: header (version, eggs and items buttons)
+-----------------------------------------------------------------------------*/
 
 #leftSideHead {
 	display: flex;
@@ -74,9 +159,9 @@ input:focus { outline: 0; }
 	transform: scale(0.95);
 	cursor: pointer;
 }
-/* Aplply this to the element to change the image */
-.btnEggsON {
-	background-image: url("../images/btnEgg2.png") !important;
+/* Apply this to the element to change the image */
+#btnEggs.btnEggsON {
+	background-image: url("../images/btnEgg2.png");
 }
 
 #btnItems {
@@ -101,39 +186,9 @@ input:focus { outline: 0; }
 }
 
 
-#leftSide {
-	background-image: url("../images/bg2.png");
-	background-attachment: fixed;
-	text-align: center;
-	padding: 0 20px 20px;
-	width: 25%;
-	z-index: 10;
-	margin: 0 auto;
-	position: fixed;
-	height: 100vh;
-	overflow: auto;
-}
-
-#leftSide::-webkit-scrollbar {
-	width: 12px;
-}
-
-#leftSide::-webkit-scrollbar-track {
-	background: #f0f0f0; 
-}
- 
-#leftSide::-webkit-scrollbar-thumb {
-	background: var(--blue2); 
-}
-
-#leftSide::-webkit-scrollbar-thumb:hover {
-	background: var(--blue1); 
-}
-
-#leftSideTop,
-#leftSideBottom {
-	display: none;
-}
+/*-----------------------------------------------------------------------------
+	LEFT SIDE: news
+-----------------------------------------------------------------------------*/
 
 #news {
 	display: flex;
@@ -154,7 +209,7 @@ input:focus { outline: 0; }
 	width: 95%;
 }
 #news ul li:first-child {
-	color: #8aadbb;
+	color: var(--blue-light);
 }
 
 #news ul li {
@@ -192,8 +247,12 @@ input:focus { outline: 0; }
 }
 
 
+/*-----------------------------------------------------------------------------
+	LEFT SIDE: search and dates
+-----------------------------------------------------------------------------*/
+
 #search {
-	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B", "Tahoma";
+	font-family: var(--font-main);
 	width: 100%;
 	padding: 4px 8px;
 	color: white;
@@ -220,13 +279,13 @@ input:focus { outline: 0; }
 	border-radius: 5px;
 	background-color: var(--blue3);
 	color: white;
-	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B";
+	font-family: var(--font-main);
 }
 
 #btnDate {
-	width: 26% !important;
-	padding: 0 !important;
-	text-align: center !important;
+	width: 26%;
+	padding: 0;
+	text-align: center;
 	line-height: 0;
 }
 
@@ -239,114 +298,183 @@ input:focus { outline: 0; }
 	display: none;
 }
 
-#exportImportDiv {
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-}
 
-#exportImportOptions {
-	display: flex;
-	justify-content: space-between;
-	margin: auto;
-	width: 100%;
-}
+/*-----------------------------------------------------------------------------
+	BUTTONS: shared look
+-----------------------------------------------------------------------------*/
 
-#exportImportOptions .btn {
-	width: calc(100% / 3) !important;
-}
-
-#exportImportZone {
-	width: 96%;
-	resize: vertical;
-	border-radius: 2px;
-	min-height: 50px;
-	height: 100px;
-	max-height: 250px;
-	outline: none;
-	margin: 2%;
-}
-
-#exportImportLog {
-	font-size: 13px;
+/* base look of every button of the left side (:where keeps the specificity low, so the more specific rules below win without !important) */
+:where(#filters, #options, #userBtns, #sorting, #mobileMenu) .btn {
+	width: calc(100% / 3);
+	height: 32px;
+	background: transparent;
 	color: var(--blue1);
-	text-align: initial;
-	margin: 0 2%;
+	transition-duration: 50ms;
+	font-family: var(--font-main);
+	position: relative;
+	white-space: nowrap;
+	margin: 1px 0;
+	display: flex;
+	align-items: center;
+	padding-bottom: 4px;
+	border-width: 10px;
+	border-image-source: url("../images/btn1.png");
+	border-image-slice: 15 15 fill;
 }
 
-#exportImportLog ul {
-	margin: 0;
+:where(#filters, #options, #userBtns, #sorting) .btn:hover {
+	cursor: pointer;
 }
 
-#showSorting, #takeScreenshot {
-	width: calc(100% / 4) !important;
-	border-bottom-right-radius: 0 !important;
-	border-right: 0 !important;
-	margin-right: 0 !important;
+:where(#filters, #options, #userBtns, #sorting) .btn:active {
+	transform: scale(0.95);
+	transition-duration: 50ms;
+	z-index: 3;
 }
 
-#sortingOrder::before {
-	font-size: 16px;
+:where(#filters .btn) img {
+	height: 16px;
+	margin-bottom: -3px;
+	margin-right: 6px;
 }
 
-#sortingOrder, #takeScreenshot2 {
-	width: calc(100% / 12) !important;
-	border-top-left-radius: 0 !important;
-	border-left: 0 !important;
-	margin-left: 0 !important;
-	text-align: center !important;
-}
-
-#takeScreenshot img {
-	width: 16px;
-	position: absolute;
-	right: 4px;
-	top: 0;
-	bottom: 0;
-	margin: auto;
-}
-
+.btn[value*="Superawakening"] { font-size: 11px; }
 
 .bi-arrow-clockwise,
-.bi-arrow-clockwise::before,
-.bi-arrow-clockwise svg {
+.bi-arrow-clockwise::before {
 	display: inline-block;
 	transform-origin: center center;
 	animation: spin 3s linear infinite;
-	-webkit-animation: spin 3s linear infinite;
 }
 @keyframes spin {
 	from { transform: rotate(0deg); }
 	to   { transform: rotate(360deg); }
 }
-@-webkit-keyframes spin {
-	from { -webkit-transform: rotate(0deg); }
-	to   { -webkit-transform: rotate(360deg); }
+
+/* state colors: they must win over every other look (hover, active, dark mode), hence the !important */
+#allVisible:active,
+#selectedVisible:active,
+#notSelectedVisible:active,
+#datamineVisible:active,
+.btnYellow {
+	color: var(--text-yellow) !important;
+	border-image-source: url("../images/btn5.png") !important;
+}
+
+#selectionBtns:active,
+#increaseBtns:active,
+#visibilityBtns:active,
+#showSorting:active,
+#exportImportBtns:active,
+#sorting .btn:active,
+.btnBlue {
+	border-image-source: url("../images/btn4.png") !important;
+	color: var(--text-blue) !important;
+}
+
+#removeFilters:active,
+.btnRed {
+	border-image-source: url("../images/btn3.png") !important;
+	color: var(--text-red) !important;
+}
+
+.btnBlue + #sortingOrder {
+	border-image-source: url("../images/btn4.png") !important;
+	color: var(--text-blue) !important;
+}
+
+.selectedFilter,
+.filterDateEnable {
+	border-image-source: url("../images/btn2.png") !important;
+}
+.filterToHide {
+	border-image-source: url("../images/btn3.png") !important;
+	color: var(--text-red) !important;
 }
 
 
+/*-----------------------------------------------------------------------------
+	BUTTON GROUPS (collapsible titles)
+-----------------------------------------------------------------------------*/
+
 .buttonGroup,
-.buttonGroup2 {
+.subGroup {
 	display: flex;
 	flex-wrap: wrap;
 }
 
-.buttonGroup2 {
+.subGroup {
 	justify-content: center;
-}
-
-.buttonGroup2 {
 	width: 100%;
 }
 
+/* the arrow icon only shows on a closed group, and a closed group hides everything except its title */
 .buttonGroup .extendedIcon,
-.buttonGroup2 .extendedIcon,
-.groupClose *:not(.buttonGroupTitle):not(.buttonGroupTitle2):not(.extendedIcon) {
+.subGroup .extendedIcon,
+.groupClose *:not(.buttonGroupTitle):not(.subGroupTitle):not(.extendedIcon) {
 	display: none !important;
 }
 .groupClose .extendedIcon {
 	display: block !important;
-	right: 5px !important;
+}
+
+.buttonGroupTitle, .subGroupTitle {
+	background-color: var(--blue2);
+	color: white;
+	margin: 8px 16px;
+	margin-top: 24px;
+	width: 100%;
+	height: 28px;
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.subGroupTitle {
+	background-color: var(--blue3);
+	margin: 8px 32px;
+	line-height: 20px;
+	width: 100%;
+}
+
+.buttonGroupTitle:hover, .subGroupTitle:hover {
+	cursor: pointer;
+}
+
+.buttonGroupTitle::before, .subGroupTitle::before,
+.buttonGroupTitle::after, .subGroupTitle::after {
+	content: ".";
+	color: transparent;
+	background-color: var(--blue2);
+	width: 16px;
+	height: 100%;
+	position: absolute;
+}
+
+.buttonGroupTitle::before, .subGroupTitle::before {
+	clip-path: polygon(50% 0, 100% 0%, 100% 100%, 50% 100%, 0% 50%);
+	left: -14px;
+}
+
+.buttonGroupTitle::after, .subGroupTitle::after {
+	clip-path: polygon(0% 0%, 50% 0%, 100% 50%, 50% 100%, 0% 100%);
+	right: -14px;
+}
+
+.subGroupTitle::before, .subGroupTitle::after {
+	background-color: var(--blue3);
+}
+
+.extendedIcon {
+	position: absolute;
+	right: 5px;
+	height: auto;
+	filter: none;
+	pointer-events: none;
+}
+
+.btnBlue .extendedIcon {
+	transform: scaleY(-1);
 }
 
 .moreInfoIcon {
@@ -366,239 +494,18 @@ input:focus { outline: 0; }
 	color: var(--blue2);
 }
 
-.group2inLine .btn { width: calc(100% / 2) !important; }
-.group4inLine .btn { width: calc(100% / 4) !important; }
-.group6inLine .btn { width: calc(100% / 6) !important; }
-.group7inLine .btn { width: calc(100% / 7) !important; }
-.group8inLine .btn { width: calc(100% / 8) !important; }
-
-.buttonGroupTitle, .buttonGroupTitle2 {
-	background-color: var(--blue2);
-	color: white;
-	margin: 8px 16px;
-	margin-top: 24px;
-	width: 100%;
-	height: 28px;
-	position: relative;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
-.buttonGroupTitle2 {
-	background-color: var(--blue3);
-	margin: 8px 32px;
-	line-height: 20px;
-	width: 100%;
-}
-
-.buttonGroupTitle:hover, .buttonGroupTitle2:hover {
-	cursor: pointer;
-}
-
-.buttonGroupTitle::before, .buttonGroupTitle2::before,
-.buttonGroupTitle::after, .buttonGroupTitle2::after {
-	content: ".";
-	color: transparent;
-	background-color: var(--blue2);
-	width: 16px;
-	height: 100%;
-	position: absolute;
-}
-
-.buttonGroupTitle::before, .buttonGroupTitle2::before {
-	clip-path: polygon(50% 0, 100% 0%, 100% 100%, 50% 100%, 0% 50%);
-	left: -14px;
-}
-
-.buttonGroupTitle::after, .buttonGroupTitle2::after {
-	clip-path: polygon(0% 0%, 50% 0%, 100% 50%, 50% 100%, 0% 100%);
-	right: -14px;
-}
-
-.buttonGroupTitle2::before, .buttonGroupTitle2::after {
-	background-color: var(--blue3);
-}
-
-#ingameThemeSkills .btn {
-	width: 45% !important;
-}
+.group2inLine .btn { width: calc(100% / 2); }
+.group4inLine .btn { width: calc(100% / 4); }
+.group6inLine .btn { width: calc(100% / 6); }
+.group7inLine .btn { width: calc(100% / 7); }
+.group8inLine .btn { width: calc(100% / 8); }
 
 
-#options {
-	position: sticky;
-	top: -1px;
-	z-index: 2;
-	background-image: url("../images/bg2.png");
-	background-attachment: fixed;
-	padding: 20px 0;
-	margin-top: -1px;
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
-}
+/*-----------------------------------------------------------------------------
+	TOOLTIPS
+-----------------------------------------------------------------------------*/
 
-.optionsSticky {
-	padding-bottom: 32px !important;
-	border-bottom: 3px solid var(--blue2);
-}
-
-.optionsSticky:after {
-	content: "";
-	position: absolute;
-	width: 100%;
-	left: 0;
-	bottom: -6px;
-	z-index: 0;
-	box-shadow: 0px -2px 5px 1px #525252;
-	margin: 0;
-}
-
-.extendedIcon {
-	position: absolute !important;
-	right: 5px !important;
-	height: auto !important;
-	filter: none !important;
-	pointer-events: none;
-}
-
-.btnBlue .extendedIcon {
-	transform: scaleY(-1);
-}
-
-#increaseBtns img,
-#increaseOptions .btn img,
-#selectionHearts .btn img {
-	height: 13px;
-	position: relative;
-}
-
-.increaseOptions2, .increaseOptions3 {
-	display: flex;
-	flex-wrap: nowrap;
-	justify-content: center;
-	margin: auto;
-}
-.increaseOptions2 .btn,
-.increaseOptions3 .btn {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
-.increaseOptions2 .btn {
-	width: calc(100% / 8) !important;
-}
-.increaseOptions3 .btn, #unlockEXRole {
-	width: calc(100% / 4) !important;
-}
-
-#increaseBtns img { margin: 0 2px; filter: saturate(0.2); }
-#increaseBtns:hover img,
-#increaseBtns[class="btn btnBlue"] img { filter: saturate(1); }
-
-#selectionOptions {
-	display: flex;
-	justify-content: center;
-	flex-direction: column;
-}
-
-#selectionPairs {
-	display: flex;
-	justify-content: center;
-}
-
-#selectionHearts { margin-bottom: 12px; }
-#selectionHearts, #selectionHearts > div {
-	display: flex;
-	flex-wrap: wrap;
-	flex-direction: row;
-	justify-content: center;
-}
-
-#selectionHearts2 .btn, 
-#selectionHearts3 .btn {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
-
-#selectionHearts2 { width: 75%; }
-#selectionHearts2 .btn {
-	width: calc(100% / 6) !important;
-}
-
-#selectionHearts3 { width: 25%; }
-#selectionHearts3 > div {
-	display: flex;
-	flex-direction: row;
-	flex-wrap: nowrap;
-	width: 100%;
-}
-#selectionHearts3 .btn {
-	width: calc(100% / 2) !important;
-}
-#selectionHearts3 > .btn:last-child {
-	width: calc(100% / 1) !important;
-}
-
-
-#selectionOptions,
-#increaseOptions,
-#visibilityOptions,
-#exportImportDiv,
-#sorting {
-	background-color: rgb(72 137 154 / 30%);
-	border-radius: 5px;
-	padding: 10px;
-	padding-bottom: 15px;
-	margin: 12px auto;
-	width: 100%;
-}
-
-#selectionBtns[class="btn btnBlue"] ~ #increaseBtns[class="btn btnBlue"] ~ #selectionOptions,
-#selectionBtns[class="btn btnBlue"] ~ #visibilityBtns[class="btn btnBlue"] ~ #selectionOptions,
-#increaseBtns[class="btn btnBlue"] ~ #visibilityBtns[class="btn btnBlue"] ~ #increaseOptions,
-#exportImportBtns[class="btn btnBlue"] ~ #showSorting[class="btn btnBlue"] ~ #exportImportDiv {
-	margin-top: 12px;
-	margin-bottom: 0px;
-	padding-bottom: 6px;
-	border-bottom-left-radius: 0px;
-	border-bottom-right-radius: 0px;
-}
-#selectionBtns[class="btn btnBlue"] ~ #increaseBtns[class="btn btnBlue"] ~ #increaseOptions,
-#selectionBtns[class="btn btnBlue"] ~ #visibilityBtns[class="btn btnBlue"] ~ #visibilityOptions,
-#increaseBtns[class="btn btnBlue"] ~ #visibilityBtns[class="btn btnBlue"] ~ #visibilityOptions,
-#exportImportBtns[class="btn btnBlue"] ~ #showSorting[class="btn btnBlue"] ~ #sorting {
-	margin-top: 0px;
-	margin-bottom: 12px;
-	padding-top: 6px;
-	border-top-left-radius: 0px;
-	border-top-right-radius: 0px;
-}
-#selectionBtns[class="btn btnBlue"] ~
-#increaseBtns[class="btn btnBlue"] ~
-#visibilityBtns[class="btn btnBlue"] ~ #increaseOptions {
-	margin-top: 0px;
-	margin-bottom: 0px;
-	padding-top: 6px;
-	padding-bottom: 6px;
-	border-bottom-left-radius: 0px;
-	border-bottom-right-radius: 0px;
-	border-top-left-radius: 0px;
-	border-top-right-radius: 0px;
-}
-
-#sorting {
-	display: none;
-	flex-wrap: wrap;
-	justify-content: center;
-}
-
-.sortingVisible {
-	display: flex !important;
-}
-
-
-/*https://www.w3schools.com/css/css_tooltip.asp*/
+/* https://www.w3schools.com/css/css_tooltip.asp */
 .tooltiptext {
 	visibility: hidden;
 	width: 100%;
@@ -625,16 +532,18 @@ input:focus { outline: 0; }
 	border-style: solid;
 	border-color: black transparent transparent transparent;
 }
-.btn:has(.tooltiptext) { overflow:visible !important; }
+.btn:has(.tooltiptext) { overflow:visible; }
 .btn:hover .tooltiptext { visibility: visible; }
 
-.tooltiptext2 {
+.tooltipWide {
 	width: 150%;
 	left: -25%;
 }
 
-.btn[value*="Superawakening"] { font-size: 11px; }
 
+/*-----------------------------------------------------------------------------
+	FILTERS (tabs and filter buttons)
+-----------------------------------------------------------------------------*/
 
 #userBtns {
 	display: flex;
@@ -663,8 +572,8 @@ input:focus { outline: 0; }
 	width: auto;
 	height: 16px;
 }
-#userBtns label:hover { background-color: #7ba7b5; }
-#userBtns label:active { background-color: #4a7b8b; z-index: 10; }
+#userBtns label:hover { background-color: var(--blue-hover); }
+#userBtns label:active { background-color: var(--blue-active); z-index: 10; }
 #userBtns input:checked + label { background-color: var(--blue1); }
 
 .tabContent {
@@ -686,42 +595,224 @@ input:focus { outline: 0; }
 #tab4:not(:checked):hover ~ .tabContent:not(#tab4Content) { display: none; }
 #tab5:not(:checked):hover ~ .tabContent:not(#tab5Content) { display: none; }
 
-
-#filters .btn,
-#options .btn,
-#userBtns .btn,
-#sorting .btn,
-#mobileMenu .btn {
-	width: calc(100% / 3);
-	height: 32px;
-	background: transparent;
-	color: var(--blue1);
-	transition-duration: 50ms;
-	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B";
-	position: relative;
-	white-space: nowrap;
-	margin: 1px 0;
-	display: flex;
-	align-items: center;
-	padding-bottom: 4px;
-	border-width: 10px;
-	border-image-source: url("../images/btn1.png");
-	border-image-slice: 15 15 fill;
+#ingameThemeSkills .btn {
+	width: 45%;
 }
 
+.syncUserBtnSyncLevel img {
+	height: 18px;
+}
+
+.syncUserBtnSyncGrid img {
+	height: 15px;
+}
+
+.syncUserBtnFav img,
+.syncUserBtnSyncLevel img,
+.syncUserBtnStar img,
+.syncUserBtnSyncGrid img,
+.filterStar img {
+	position: absolute;
+	left: 0px;
+	right: 0px;
+	margin: auto;
+	top: 0px;
+	bottom: 0px;
+}
+
+#removeFiltersMobile { display: none; }
+
+
+/*-----------------------------------------------------------------------------
+	OPTIONS BAR (sticky)
+-----------------------------------------------------------------------------*/
+
+#options {
+	position: sticky;
+	top: -1px;
+	z-index: 2;
+	background-image: url("../images/bg2.png");
+	background-attachment: fixed;
+	padding: 20px 0;
+	margin-top: -1px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.optionsSticky {
+	border-bottom: 3px solid var(--blue2);
+}
+#options.optionsSticky {
+	padding-bottom: 32px;
+}
+
+.optionsSticky:after {
+	content: "";
+	position: absolute;
+	width: 100%;
+	left: 0;
+	bottom: -6px;
+	z-index: 0;
+	box-shadow: 0px -2px 5px 1px #525252;
+	margin: 0;
+}
+
+#showSorting, #takeScreenshot {
+	width: calc(100% / 4);
+	border-bottom-right-radius: 0;
+	border-right: 0;
+	margin-right: 0;
+}
+
+#sortingOrder::before {
+	font-size: 16px;
+}
+
+#sortingOrder, #downloadScreenshot {
+	width: calc(100% / 12);
+	border-top-left-radius: 0;
+	border-left: 0;
+	margin-left: 0;
+	text-align: center;
+}
+
+#lockMode,
+#viewMode {
+	width: calc(100% / 6);
+}
+
+#lockMode::after,
+#viewMode::after {
+	content: " ";
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	padding: 0;
+	position: absolute;
+	top: -5px;
+	right: 0px;
+	bottom: -4px;
+	left: 0;
+	margin: auto;
+}
+
+#lockMode::after {
+	background-image: url(../images/lock1.png);
+}
+#viewMode::after {
+	background-image: url(../images/view1.png);
+}
+
+
+/*-----------------------------------------------------------------------------
+	OPTION PANELS
+-----------------------------------------------------------------------------*/
+
+#selectionOptions,
+#increaseOptions,
+#visibilityOptions,
+#exportImportDiv,
+#sorting {
+	background-color: rgb(72 137 154 / 30%);
+	border-radius: 5px;
+	padding: 10px;
+	padding-bottom: 15px;
+	margin: 12px auto;
+	width: 100%;
+}
+
+/* selection */
+#selectionOptions {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+}
+
+#selectionPairs {
+	display: flex;
+	justify-content: center;
+}
+
+#heartOptions { margin-bottom: 12px; }
+#heartOptions, #heartOptions > div {
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: row;
+	justify-content: center;
+}
+
+#heartColors .btn, 
+#heartShift .btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#heartColors { width: 75%; }
+#heartColors .btn {
+	width: calc(100% / 6);
+}
+
+#heartShift { width: 25%; }
+#heartShift > div {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	width: 100%;
+}
+#heartShift .btn {
+	width: calc(100% / 2);
+}
+#heartShift > .btn:last-child {
+	width: calc(100% / 1);
+}
+
+/* increase */
+#increaseBtns img,
+#increaseOptions .btn img,
+#heartOptions .btn img {
+	height: 13px;
+	position: relative;
+}
+
+.increaseRow, .resetRow {
+	display: flex;
+	flex-wrap: nowrap;
+	justify-content: center;
+	margin: auto;
+}
+.increaseRow .btn,
+.resetRow .btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.increaseRow .btn {
+	width: calc(100% / 8);
+}
+.resetRow .btn, #unlockEXRole {
+	width: calc(100% / 4);
+}
+
+#increaseBtns img { margin: 0 2px; filter: saturate(0.2); }
+#increaseBtns:hover img,
+#increaseBtns[class="btn btnBlue"] img { filter: saturate(1); }
+
+/* visibility */
 #visibilityMode {
 	display: flex;
 	flex-wrap: nowrap;
 	margin: auto;
 	width: 100%;
 }
-#visibilityMode .btn {
+:where(#visibilityMode) .btn {
 	width: calc(100% / 4);
 }
 
 #notSelectedVisible,
 #datamineVisible {
-	width: calc(100% / 2) !important;
+	width: calc(100% / 2);
 }
 
 #visibilityOptions {
@@ -760,140 +851,68 @@ input:focus { outline: 0; }
 	align-items: center;
 }
 
-#filters .btn:hover,
-#options .btn:hover,
-#userBtns .btn:hover,
-#sorting .btn:hover {
-	cursor: pointer;
+/* sorting */
+#sorting {
+	display: none;
+	flex-wrap: wrap;
+	justify-content: center;
 }
 
-#filters .btn:active,
-#options .btn:active,
-#userBtns .btn:active,
-#sorting .btn:active {
-	transform: scale(0.95);
-	transition-duration: 50ms;
-	z-index: 3;
+#sorting.sortingVisible {
+	display: flex;
 }
 
-#lockMode,
-#viewMode {
-	width: calc(100% / 6) !important;
+/* export / import */
+#exportImportDiv {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
 }
 
-#lockMode::after,
-#viewMode::after {
-	content: " ";
-	background-position: center;
-	background-size: contain;
-	background-repeat: no-repeat;
-	padding: 0;
-	position: absolute;
-	top: -5px;
-	right: 0px;
-	bottom: -4px;
-	left: 0;
+#exportImportOptions {
+	display: flex;
+	justify-content: space-between;
 	margin: auto;
+	width: 100%;
 }
 
-#lockMode::after {
-	background-image: url(../images/lock1.png);
-}
-#viewMode::after {
-	background-image: url(../images/view1.png);
+#exportImportOptions .btn {
+	width: calc(100% / 3);
 }
 
-#allVisible:active,
-#selectedVisible:active,
-#notSelectedVisible:active,
-#datamineVisible:active,
-.btnYellow {
-	color: #7a7710 !important;
-	border-image-source: url("../images/btn5.png") !important;
+#exportImportZone {
+	width: 96%;
+	resize: vertical;
+	border-radius: 2px;
+	min-height: 50px;
+	height: 100px;
+	max-height: 250px;
+	outline: none;
+	margin: 2%;
 }
 
-#selectionBtns:active,
-#increaseBtns:active,
-#visibilityBtns:active,
-#showSorting:active,
-#exportImportBtns:active,
-#sorting .btn:active,
-.btnBlue {
-	border-image-source: url("../images/btn4.png") !important;
-	color: #325fb3 !important;
+#exportImportLog {
+	font-size: 13px;
+	color: var(--blue1);
+	text-align: initial;
+	margin: 0 2%;
 }
 
-#removeFilters:active,
-.btnRed {
-	border-image-source: url("../images/btn3.png") !important;
-	color: #7a1010 !important;
+#exportImportLog ul {
+	margin: 0;
 }
 
-#removeFilters2 { display: none; }
 
-#showSorting:hover + #sorting {
-	display: block !important;
-}
-
-.btnBlue + #sortingOrder {
-	border-image-source: url("../images/btn4.png") !important;
-	color: #325fb3 !important;
-}
-
-#filters .btn img {
-	height: 16px;
-	margin-bottom: -3px;
-	margin-right: 6px;
-}
-
-.selectedFilter,
-.selectedOption,
-.filterDateEnable {
-	border-image-source: url("../images/btn2.png") !important;
-	transition-duration: 500ms;
-}
-.filterToHide {
-	border-image-source: url("../images/btn3.png") !important;
-	color: #7a1010 !important;
-}
-
-#userBtns .buttonGroup:first-child .buttonGroupTitle {
-	margin-top: 12px;
-}
-
-.syncUserBtnSyncLevel img {
-	height: 18px !important;
-}
-
-.syncUserBtnSyncGrid img {
-	height: 15px !important;
-}
-
-.syncUserBtnFav img,
-.syncUserBtnSyncLevel img,
-.syncUserBtnStar img,
-.syncUserBtnSyncGrid img,
-.filterStar img {
-	position: absolute;
-	left: 0px !important;
-	right: 0px !important;
-	margin: auto !important;
-	top: 0px !important;
-	bottom: 0px !important;
-}
+/*-----------------------------------------------------------------------------
+	LEFT SIDE: footer (credits, dark mode button)
+-----------------------------------------------------------------------------*/
 
 #credits {
 	color: var(--blue1);
 	margin: 32px 0;
-	font-family: "kenya-SouthSide", "kenya-NewRodinProN-B";
+	font-family: var(--font-main);
 	text-align: center;
 }
-
-#leftSide a {
-	color: #103742;
-	text-decoration: none;
-}
-
 
 #btnDarkMode {
 	width: 81px;
@@ -908,6 +927,9 @@ input:focus { outline: 0; }
 }
 
 
+/*-----------------------------------------------------------------------------
+	RIGHT SIDE: layout and counter
+-----------------------------------------------------------------------------*/
 
 #rightSide {
 	background-attachment: fixed;
@@ -962,6 +984,11 @@ input:focus { outline: 0; }
 #pairsCounterFound { margin-right: auto; }
 #pairsCounterFoundTotal { margin-left: auto; }
 
+
+/*-----------------------------------------------------------------------------
+	RIGHT SIDE: filters used
+-----------------------------------------------------------------------------*/
+
 #filtersUsed {
 	color: var(--blue1);
 	text-align: center;
@@ -977,7 +1004,7 @@ input:focus { outline: 0; }
 #filtersUsed span,
 .separator span {
 	margin: 5px 8px;
-	background-color: rgb(150 200 220 / 40%);
+	background-color: rgb(var(--sky) / 40%);
 	padding: 2px 10px;
 	border-radius: 5px;
 	display: flex;
@@ -1006,18 +1033,16 @@ input:focus { outline: 0; }
 	margin-right: 10px;
 }
 
-.modeEgg .syncPair .syncStar {
-	display: block;
-}
-.modeEgg .syncPair .syncGrid {
-	display: none;
-}
+
+/*-----------------------------------------------------------------------------
+	SYNC PAIRS: grid and cards
+-----------------------------------------------------------------------------*/
 
 #syncPairs {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
-	background-color: rgb(150 200 220 / 40%);
+	background-color: rgb(var(--sky) / 40%);
 	padding: 20px;
 	border-radius: 20px;
 	color: var(--blue1);
@@ -1038,6 +1063,14 @@ input:focus { outline: 0; }
 	opacity: 1;
 }
 
+.modeEgg .syncPair .syncStar {
+	display: block;
+}
+.modeEgg .syncPair .syncGrid {
+	display: none;
+}
+
+/* star */
 .syncStar {
 	position: absolute;
 	left: 0;
@@ -1054,19 +1087,17 @@ input:focus { outline: 0; }
 .syncGrid img,
 .syncRoleEX img,
 .syncImages img {
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
+	pointer-events: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
 }
 
 .syncStar img {
 	width: 100%;
 }
 
+/* favorite heart */
 .syncFav {
 	position: absolute;
 	right: 0;
@@ -1105,9 +1136,9 @@ input:focus { outline: 0; }
 	padding: 4px;
 	border: 2px solid var(--blue2);
 	border-radius: 5px;
-	background-color: rgb(150 200 220 / 90%);
-	background-image: url("../images/bg.png") !important;
-	box-shadow: -1px 1px 3px #00000096;
+	background-color: rgb(var(--sky) / 90%);
+	background-image: url("../images/bg.png");
+	box-shadow: -1px 1px 3px var(--shadow);
 }
 /*heart icon themselves*/
 .selected .syncFav:hover img {
@@ -1117,7 +1148,7 @@ input:focus { outline: 0; }
 	height: auto;
 	max-width: 22px;
 	max-height: 22px;
-	pointer-events: auto !important;
+	pointer-events: auto;
 }
 /*bg color of selected heart when heart selection*/
 .selected .syncFav:hover img[class="currentImage"] {
@@ -1129,6 +1160,7 @@ input:focus { outline: 0; }
 	display: flex;
 }
 
+/* level and grid */
 .syncLevel {
 	position: absolute;
 	left: 0%;
@@ -1160,6 +1192,7 @@ input:focus { outline: 0; }
 	width: 100%;
 }
 
+/* roles */
 .syncRoles {
 	display: flex;
 	flex-direction: column;
@@ -1168,7 +1201,7 @@ input:focus { outline: 0; }
 	left: 4%;
 	width: 20%;
 	aspect-ratio: 1;
-	height: auto !important;
+	height: auto;
 	margin: 0;
 	cursor: pointer;
 }
@@ -1201,6 +1234,7 @@ input:focus { outline: 0; }
 	width: 100%;
 }
 
+/* pokemon image */
 .syncImages {
 	width: 100%;
 	height: 100%;
@@ -1222,6 +1256,7 @@ input:focus { outline: 0; }
 	aspect-ratio: 1;
 }
 
+/* only the current image of each group is visible */
 .syncLevel img,
 .syncStar img,
 .syncFav img,
@@ -1240,13 +1275,17 @@ input:focus { outline: 0; }
 
 .syncGrid .currentImage:first-child,
 .selected .syncGrid .currentImage:first-child {
-	display: none !important;
+	display: none;
 }
 .selected:hover .syncGrid .currentImage:first-child,
 .selected .syncGrid .currentImage:not(:first-child) {
-	display: flex !important;
+	display: flex;
 }
 
+
+/*-----------------------------------------------------------------------------
+	SYNC PAIRS: info tooltip
+-----------------------------------------------------------------------------*/
 
 .selected:hover > .syncInfos {
 	display: flex;
@@ -1262,7 +1301,7 @@ input:focus { outline: 0; }
 	border: 2px solid var(--blue2);
 	border-radius: 5px;
 	border-top-left-radius: 0;
-	background-color: rgb(150 200 220 / 90%);
+	background-color: rgb(var(--sky) / 90%);
 	background-image: url("../images/bg.png");
 	background-size: contain;
 	width: 200%;
@@ -1273,7 +1312,7 @@ input:focus { outline: 0; }
 	top: 0;
 	z-index: 4;
 	pointer-events: none;
-	box-shadow: -3px 3px 3px #00000096;
+	box-shadow: -3px 3px 3px var(--shadow);
 }
 
 .syncInfos > p:empty {
@@ -1285,9 +1324,9 @@ input:focus { outline: 0; }
 	width: 100%;
 }
 
-.infoDexNum {
-	width: auto !important;
-	margin: auto !important;
+.syncInfos > .infoDexNum {
+	width: auto;
+	margin: auto;
 	color: white;
 	border: 2px solid var(--blue2);
 	border-bottom: none;
@@ -1299,12 +1338,12 @@ input:focus { outline: 0; }
 	top: 5px;
 	left: -28px;
 	transform: rotate(270deg);
-	box-shadow: -2px -2px 3px #00000096;
+	box-shadow: -2px -2px 3px var(--shadow);
 }
 
-.infoTrainerName {
-	width: auto !important;
-	margin: auto 0 !important;
+.syncInfos > .infoTrainerName {
+	width: auto;
+	margin: auto 0;
 	order: 2;
 }
 
@@ -1312,24 +1351,24 @@ input:focus { outline: 0; }
 	order: 4;
 }
 
-.infoPokemonNum {
+.syncInfos > .infoPokemonNum {
 	color: transparent;
 	line-height: 0;
 	border-top: 1px solid var(--blue1);
-	margin-top: 6px !important;
+	margin-top: 6px;
 	padding-top: 2px;
 	order: 5;
 }
 
-.infoPokemonName {
-	width: auto !important;
-	margin: auto 0 !important;
+.syncInfos > .infoPokemonName {
+	width: auto;
+	margin: auto 0;
 	order: 3;
 }
 
-.infoPokemonType,
-.infoPokemonWeak {
-	width: 50% !important;
+.syncInfos > .infoPokemonType,
+.syncInfos > .infoPokemonWeak {
+	width: 50%;
 	order: 6;
 }
 
@@ -1363,55 +1402,9 @@ input:focus { outline: 0; }
 }
 
 
-#linkTool {
-	color: var(--blue2);
-	margin: 0;
-	font-family: monospace;
-	display: flex;
-	width: 100%;
-}
-
-#linkToolVer { margin-right: auto; }
-#linkToolUrl { margin-left: auto; }
-
-#linkTool span:first-child {
-	position: relative;
-	left: 0;
-	margin-right: auto;
-}
-
-#linkTool span:last-child {
-	position: relative;
-	right: 0;
-	margin-left: auto;
-}
-
-
-#screenshot {
-	color: var(--blue1);
-	margin-top: 20px;
-}
-
-#screenshot canvas,
-#screenshot img {
-	border: 1px solid var(--blue1);
-	width: 100% !important;
-	height: auto !important;
-}
-
-.hide { display: none !important; }
-.show { display: initial !important; }
-
-
-/* Apply to element before screenshot */
-.forScreenshot{
-	width: 100% !important;
-	border-radius: 5px !important;
-}
-.forScreenshot::before,
-.forScreenshot::after {
-	display: none !important;
-}
+/*-----------------------------------------------------------------------------
+	SEPARATORS
+-----------------------------------------------------------------------------*/
 
 #separatorsOptions {
 	display: flex;
@@ -1438,7 +1431,7 @@ input:focus { outline: 0; }
 
 .separator::before {
 	content: "";
-	background-color: rgb(150 200 220 / 80%);
+	background-color: rgb(var(--sky) / 80%);
 	margin-right: 0;
 	border-radius: 5px;
 	width: 32%;
@@ -1446,7 +1439,7 @@ input:focus { outline: 0; }
 }
 .separator::after {
 	content: "";
-	background-color: rgb(150 200 220 / 80%);
+	background-color: rgb(var(--sky) / 80%);
 	margin-left: 0;
 	border-radius: 5px;
 	width: 32%;
@@ -1454,11 +1447,15 @@ input:focus { outline: 0; }
 }
 
 
+/*-----------------------------------------------------------------------------
+	ITEMS
+-----------------------------------------------------------------------------*/
+
 #items {
 	display: flex;
 	justify-content: center;
 	margin-bottom: 20px;
-	background-color: rgb(150 200 220 / 40%);
+	background-color: rgb(var(--sky) / 40%);
 	border-radius: 20px;
 	padding: 5px;
 	flex-wrap: wrap;
@@ -1476,7 +1473,7 @@ input:focus { outline: 0; }
 	position: relative;
 	margin: 5px;
 	filter: drop-shadow(1px 3px 0px #ABCDEF);
-	-webkit-touch-callout: none !important;
+	-webkit-touch-callout: none;
 }
 
 .item::selection {
@@ -1512,7 +1509,7 @@ input:focus { outline: 0; }
 
 .itemImg {
 	width: 100%;
-	-webkit-touch-callout: none !important;
+	-webkit-touch-callout: none;
 }
 
 .itemName {
@@ -1526,13 +1523,10 @@ input:focus { outline: 0; }
 	right: 5px;
 	bottom: 5px;
 	text-shadow: rgb(60, 114, 128) 2px 0px 0px, rgb(60, 114, 128) 1.75517px 0.958851px 0px, rgb(60, 114, 128) 1.0806px 1.68294px 0px, rgb(60, 114, 128) 0.141474px 1.99499px 0px, rgb(60, 114, 128) -0.832294px 1.81859px 0px, rgb(60, 114, 128) -1.60229px 1.19694px 0px, rgb(60, 114, 128) -1.97998px 0.28224px 0px, rgb(60, 114, 128) -1.87291px -0.701566px 0px, rgb(60, 114, 128) -1.30729px -1.5136px 0px, rgb(60, 114, 128) -0.421592px -1.95506px 0px, rgb(60, 114, 128) 0.567324px -1.91785px 0px, rgb(60, 114, 128) 1.41734px -1.41108px 0px, rgb(60, 114, 128) 1.92034px -0.558831px 0px;
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	-khtml-user-select: none !important;
-	-moz-user-select: none !important;
-	-o-user-select: none !important;
-	user-select: none !important;
+	pointer-events: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
 }
 
 .itemCount::before {
@@ -1543,7 +1537,69 @@ input:focus { outline: 0; }
 	display: none;
 }
 
+
+/*-----------------------------------------------------------------------------
+	LINK TOOL AND SCREENSHOT
+-----------------------------------------------------------------------------*/
+
+#linkTool {
+	color: var(--blue2);
+	margin: 0;
+	font-family: monospace;
+	display: flex;
+	width: 100%;
+}
+
+#linkToolVer { margin-right: auto; }
+#linkToolUrl { margin-left: auto; }
+
+#screenshot {
+	color: var(--blue1);
+	margin-top: 20px;
+}
+
+#screenshot img {
+	border: 1px solid var(--blue1);
+	width: 100%;
+	height: auto;
+}
+
+
+/*-----------------------------------------------------------------------------
+	UTILITIES (applied by script.js, they must win over everything)
+-----------------------------------------------------------------------------*/
+
+.hide { display: none !important; }
+
+/* Apply to element before screenshot */
+.forScreenshot {
+	width: 100% !important;
+	border-radius: 5px !important;
+}
+.forScreenshot::before,
+.forScreenshot::after {
+	display: none !important;
+}
+
+
+/*-----------------------------------------------------------------------------
+	FULL WIDTH OPTION ("fullWidth" class on <html>, set by index.html and script.js)
+-----------------------------------------------------------------------------*/
+
+.fullWidth #main { width: 100%; }
+.fullWidth #rightSide { margin-left: 25%; width: 100%; }
+@media only screen and (max-width: 1600px) { .fullWidth #rightSide { margin-left: 30%; } }
+@media only screen and (max-width: 1400px) { .fullWidth #rightSide { margin-left: 40%; } }
+@media only screen and (max-width: 1200px) { .fullWidth #rightSide { margin-left: 50%; } }
+@media only screen and (max-width: 1024px) { .fullWidth #rightSide { margin-left: auto; } }
+
+
+/*-----------------------------------------------------------------------------
+	LARGE SCREENS
+-----------------------------------------------------------------------------*/
+
 @media screen and (min-width: 2048px) {
 	#leftSide { max-width: 500px; }
+	/* !important: must also win over the full width option above */
 	#rightSide { width: calc(100% - 500px) !important; margin-left: 500px !important; }
 }

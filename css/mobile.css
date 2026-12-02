@@ -1,5 +1,6 @@
-#mobileDetection { opacity: 0; width: 0px; }
-
+/*-----------------------------------------------------------------------------
+	MOBILE MENU (bottom bar, only displayed on small screens, see below)
+-----------------------------------------------------------------------------*/
 
 #mobileMenu {
 	display: none;
@@ -25,6 +26,7 @@
 	transition-duration: 50ms;
 }
 
+/* close button of the mobile left side, and remove filters button */
 #mobileMenuHome {
 	margin: auto;
 	position: relative;
@@ -38,13 +40,13 @@
 	font-family: "kenya-NewRodinProN-B", "Tahoma";
 	font-size: 16px;
 	color: white;
-	text-shadow: -1px -1px 0 #398093,	1px -1px 0 #398093,	-1px 1px 0 #398093,	1px 1px 0 #398093;
+	text-shadow: -1px -1px 0 var(--blue-outline),	1px -1px 0 var(--blue-outline),	-1px 1px 0 var(--blue-outline),	1px 1px 0 var(--blue-outline);
 	transition-duration: 50ms;
 }
 
-#removeFilters2:hover,
+#removeFiltersMobile:hover,
 #mobileMenuHome:hover,
-#removeFilters2:active,
+#removeFiltersMobile:active,
 #mobileMenuHome:active {
 	transition-duration: 50ms;
 	transform: scale(0.9);
@@ -52,12 +54,14 @@
 }
 
 
+/*-----------------------------------------------------------------------------
+	MEDIUM SCREENS: the left side takes more room
+-----------------------------------------------------------------------------*/
+
 @media only screen and (max-width: 1600px) {
 	#main { width: 100%; }
 	#leftSide { width: 30%; }
 	#rightSide { width: 70%; }
-
-	#visibilityOptions2 div:nth-child(4) { display: none; }
 }
 
 @media only screen and (max-width: 1400px) {
@@ -70,22 +74,29 @@
 	#rightSide { width: 50%; }
 }
 
+
+/*-----------------------------------------------------------------------------
+	SMALL SCREENS (phones and tablets)
+	The left side becomes a popup opened from the mobile menu
+-----------------------------------------------------------------------------*/
+
 @media only screen and (max-width: 1024px) {
 
+	/* page layout */
 	#leftSide::-webkit-scrollbar {
 		width: initial;
 	}
 
 	#leftSide::-webkit-scrollbar-track {
-		background: initial; 
+		background: initial;
 	}
-	 
+
 	#leftSide::-webkit-scrollbar-thumb {
-		background: initial; 
+		background: initial;
 	}
 
 	#leftSide::-webkit-scrollbar-thumb:hover {
-		background: initial; 
+		background: initial;
 	}
 
 	body {
@@ -120,11 +131,22 @@
 		background-image: none;
 	}
 
-	.leftSideVisible {
-		display: flex !important;
+	#leftSide.leftSideVisible {
+		display: flex;
 		flex-direction: column;
 	}
 
+	#rightSide {
+		position: absolute;
+		z-index: 2;
+		overflow-y: overlay;
+	}
+
+	#mobileMenu {
+		display: flex;
+	}
+
+	/* left side popup */
 	.checkboxOption:has(#syncInfosVisible),
 	.checkboxOption:has(#fullWidthVisible) {
 		display: none;
@@ -140,7 +162,7 @@
 		padding-bottom: 20px;
 		width: 90%;
 		max-height: 70%;
-		border: 2px solid #398093;
+		border: 2px solid var(--blue-outline);
 	}
 
 	#leftSideTop,
@@ -162,7 +184,7 @@
 		width: auto;
 		margin: auto;
 		color: white;
-		text-shadow: -1px -1px 0 #398093,	1px -1px 0 #398093,	-1px 1px 0 #398093,	1px 1px 0 #398093;
+		text-shadow: -1px -1px 0 var(--blue-outline),	1px -1px 0 var(--blue-outline),	-1px 1px 0 var(--blue-outline),	1px 1px 0 var(--blue-outline);
 	}
 
 	#leftSideBottom {
@@ -175,7 +197,7 @@
 		position: relative;
 	}
 
-	#removeFilters2 {
+	#removeFiltersMobile {
 		display: block;
 		height: fit-content;
 		margin: auto;
@@ -184,83 +206,112 @@
 		right: 18px;
 		top: 0;
 		bottom: 0;
-		border: 1px solid #398093;
+		border: 1px solid var(--blue-outline);
 		border-radius: 16px;
-		color: #398093;
+		color: var(--blue-outline);
 	}
 
-	#rightSide {
-		position: absolute;
-		z-index: 2;
-		overflow-y: overlay;
+	#credits {
+		width: 90%;
+		margin: 15px auto;
+		font-size: 11px;
 	}
 
-	.sortingVisible .btn {
-		width: calc(100% / 2) !important;
+	#btnDarkMode {
+		width: 64px;
+		height: 64px;
 	}
 
-	.increaseOptions2, .increaseOptions3, #visibilityMode, #exportImportOptions {
-		flex-wrap: wrap;
-	}
-
-	.increaseOptions2 .btn {
-		width: calc(100% / 4) !important;
-	}
-	.increaseOptions3 .btn, #unlockEXRole {
-		width: calc(100% / 2) !important;
-	}
-	#selectionHearts2 {
-		width: calc(100% / (3 / 2));
-	}
-	#selectionHearts2 .btn {
-		width: calc(100% / 4) !important;
-	}
-	#selectionHearts3 {
-		width: calc(100% / 3);
-	}
-
-	#allVisible, #selectedVisible, #notSelectedVisible, #datamineVisible {
-		width: calc(100% / 2) !important;
-	}
-
-	#exportImportOptions .btn {
-		width: calc(100% / 2) !important;
-	}
-
-	#filters .btn, #options .btn, #userBtns .btn, #sorting .btn, #mobileMenu .btn {
-		padding-bottom: 0px;
-	}
-	#filters .btn img {
-		margin-bottom: 0px;
-	}
-
-	#mobileMenu {
-		display: flex;
-	}
-
+	/* buttons and option panels */
 	#options {
 		position: static;
 		background-image: none;
 	}
 
-	.optionsSticky {
-		padding-bottom: 20px !important;
-		border-bottom: none !important;
+	#options.optionsSticky {
+		padding-bottom: 20px;
+		border-bottom: none;
 	}
+
 	.optionsSticky:after {
 		content: none;
 	}
 
-	#visibilityOptions2 div:nth-child(3) { display: none; }
-
-	.smallerText {
-		font-size: 12px !important;
+	:where(#filters, #options, #userBtns, #sorting, #mobileMenu) .btn {
+		padding-bottom: 0px;
 	}
 
+	:where(#filters .btn) img {
+		margin-bottom: 0px;
+	}
+
+	.btn.smallerText {
+		font-size: 12px;
+	}
+
+	.sortingVisible .btn {
+		width: calc(100% / 2);
+	}
+
+	.increaseRow, .resetRow, #visibilityMode, #exportImportOptions {
+		flex-wrap: wrap;
+	}
+
+	.increaseRow .btn {
+		width: calc(100% / 4);
+	}
+
+	.resetRow .btn, #unlockEXRole {
+		width: calc(100% / 2);
+	}
+
+	#heartColors {
+		width: calc(100% / (3 / 2));
+	}
+
+	#heartColors .btn {
+		width: calc(100% / 4);
+	}
+
+	#heartShift {
+		width: calc(100% / 3);
+	}
+
+	#allVisible, #selectedVisible, #notSelectedVisible, #datamineVisible {
+		width: calc(100% / 2);
+	}
+
+	#exportImportOptions .btn {
+		width: calc(100% / 2);
+	}
+
+	/* counter and filters used */
+	.counter {
+		padding: 0;
+		padding-top: 3px;
+		word-spacing: -5px;
+		font-size: 16px;
+	}
+
+	.counter::before,
+	.counter::after {
+		height: 100%;
+	}
+
+	#pairsCounterFound { text-align: left; }
+
+	#pairsCounterFoundTotal { text-align: right; }
+
+	#filtersUsed span img {
+		height: 1.1em;
+	}
+
+	/* sync pairs */
 	#syncPairs {
 		padding: 4px;
 		gap: 4px;
 	}
+
 	.syncPair {
 		max-width: 24%;
 		height: auto;
@@ -286,15 +337,11 @@
 		aspect-ratio: 1;
 	}
 
-
-	.selected:hover > .syncInfos {
+	.syncPair:hover > .syncInfos {
 		display: none;
 	}
 
-	.syncPair:hover > .syncInfos {
-		display: none !important;
-	}
-
+	/* items */
 	#items {
 		flex-wrap: wrap;
 	}
@@ -318,36 +365,50 @@
 		width: 50%;
 		padding: 2px;
 	}
+}
 
-	.counter {
-		padding: 0;
-		padding-top: 3px;
-		word-spacing: -5px;
-		font-size: 16px;
+
+/*-----------------------------------------------------------------------------
+	PHONES: the texts of the buttons fit inside them
+	(smaller font, a long text goes on 2 lines, fewer buttons per line)
+-----------------------------------------------------------------------------*/
+
+@media only screen and (max-width: 600px) {
+	/* thin top/bottom borders in the layout, but the image keeps its 10px edges:
+	   the button is 32px high with one line of text, and grows with a second line */
+	:where(#filters, #options, #sorting) .btn {
+		white-space: normal;
+		height: auto;
+		min-height: 32px;
+		border-width: 4px 10px;
+		border-image-width: 2.5 1;
+		padding-left: 3px;
+		padding-right: 3px;
+		font-size: 12px;
+		line-height: 1.1;
+		text-align: left;
 	}
 
-	.counter::before,
-	.counter::after {
-		height: 100%;
+	.btn.smallerText { font-size: 11px; }
+
+	/* same place as with the 10px borders */
+	:where(#filters, #options, #sorting) .btn .tooltiptext { bottom: calc(100% + 6px); }
+	#lockMode::after,
+	#viewMode::after {
+		top: 1px;
+		bottom: 2px;
 	}
 
-	#pairsCounterFound { text-align: left; }
-	#pairsCounterFoundTotal { text-align: right; }
+	.group4inLine .btn,
+	.group6inLine .btn { width: calc(100% / 3); }
 
-	#filtersUsed span img {
-		height: 1.1em;
+	.group7inLine .btn,
+	.group8inLine .btn { width: calc(100% / 4); }
+
+	[id^="roleCombi"] { width: calc(100% / 2); }
+
+	#increaseBtns img {
+		margin: 0;
+		height: 11px;
 	}
-
-	#credits {
-		width: 90%;
-		margin: 15px auto;
-		font-size: 11px;
-	}
-
-	#btnDarkMode {
-		width: 64px;
-		height: 64px;
-	}
-
-	#mobileDetection { width: 1px; }
 }

@@ -1,3 +1,10 @@
+/*-----------------------------------------------------------------------------
+	VIEW MODE (enabled by the eye button): only the pokemon images are shown
+	The display !important are kept on purpose: this mode must hide the card
+	elements whatever their state (selected, hover) and the visibility options.
+-----------------------------------------------------------------------------*/
+
+/* buttons that change the selection are greyed out and can't be clicked */
 #selectionBtns,
 #increaseBtns,
 #fullSelection,
@@ -7,15 +14,13 @@
 #increaseSyncLevel,
 #increaseFavorite,
 #lockMode,
-#editOrderMode,
-#sortByCustom,
 #exportSelection,
 #importSelection,
 #exportImportBtns {
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	user-select: none !important;
+	pointer-events: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
 	filter: opacity(32%);
 }
 
@@ -23,12 +28,26 @@
 #increaseOptions,
 #exportImportDiv { display: none; }
 
+/* view button turned on */
 #viewMode {
-	border-image-source: url("../images/btn5.png") !important;
+	border-image-source: url("../images/btn5.png");
 }
 #viewMode::after {
 	filter: none;
 	background-image: url(../images/view2.png);
+}
+
+/* counter */
+#pairsCounterFoundTotal { margin-left: auto; }
+
+
+/*-----------------------------------------------------------------------------
+	CARDS
+-----------------------------------------------------------------------------*/
+
+/* every card is fully visible, without star, heart, level and grid */
+.syncPair {
+	opacity: 1;
 }
 
 #pairsCounterFound,
@@ -40,26 +59,26 @@
 	display: none !important;
 }
 
-#pairsCounterFoundTotal { margin-left: auto; }
-
-.syncPair {
-	opacity: 1 !important;
-}
-
+/* pokemon image: the first one, the last one on hover */
 .syncImages img {
 	display: none !important;
 }
-
 .syncImages img:first-child {
 	display: block !important;
 }
-
 .syncImages:hover img:first-child {
 	display: none !important;
 }
-
 .syncImages:hover img:last-child {
 	display: block !important;
+}
+
+/* EX role: only shown on hover, and can't be clicked */
+.syncRoleEX {
+	pointer-events: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
 }
 .syncPair:hover .syncRoleEX {
 	display: block !important;
@@ -70,15 +89,10 @@
 .syncRoleEX img:last-child {
 	display: block !important;
 }
-.syncRoleEX {
-	pointer-events: none !important;
-	-webkit-touch-callout: none !important;
-	-webkit-user-select: none !important;
-	user-select: none !important;
-}
 
+/* info tooltip on hover, for every card */
 .syncPair:hover > .syncInfos {
 	display: flex !important;
-	flex-wrap: wrap !important;
-	justify-content: space-between !important;
+	flex-wrap: wrap;
+	justify-content: space-between;
 }
