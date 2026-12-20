@@ -1746,6 +1746,25 @@ function takeScreenshot(id) {
 	});
 }
 
+/* first background image and first opaque colour found from el up to <html>
+   (getComputedStyle gives absolute url(), so it works in the html2canvas clone) */
+function getPageBackground(el) {
+	const bg = { image:"none", repeat:"repeat", size:"auto", color:null };
+	for(let node = el; node && node.nodeType === 1; node = node.parentElement) {
+		const cs = getComputedStyle(node);
+		if(bg.image === "none" && cs.backgroundImage !== "none") {
+			bg.image = cs.backgroundImage;
+			bg.repeat = cs.backgroundRepeat;
+			bg.size = cs.backgroundSize;
+		}
+		if(!bg.color && cs.backgroundColor !== "transparent" && !/rgba\(.*,\s*0\)$/.test(cs.backgroundColor)) {
+			bg.color = cs.backgroundColor;
+		}
+		if(bg.image !== "none" && bg.color) break;
+	}
+	return bg;
+}
+
 function renderScreenshot(id) {
 
 	document.getElementById("screenshot").classList.add("hide");
@@ -1754,11 +1773,27 @@ function renderScreenshot(id) {
 	document.getElementById("items").classList.add("forScreenshot");
 	document.getElementById("linkTool").classList.remove("hide");
 
+	/* the textured background is painted by an ancestor of #rightSide (and with
+	   background-attachment: fixed), which html2canvas does not draw: copy it onto the clone */
+	const pageBg = getPageBackground(document.getElementById("rightSide"));
+
 	html2canvas(document.getElementById("rightSide"),{
-			backgroundColor:null,
+			backgroundColor:pageBg.color,
 			windowWidth:1920,
 			windowHeight:1080,
-			scale:1
+			scale:1,
+			onclone: doc => {
+				const clone = doc.getElementById("rightSide");
+				if(!clone) return;
+				clone.style.backgroundColor = pageBg.color;
+				if(pageBg.image !== "none") {
+					clone.style.backgroundImage = pageBg.image;
+					clone.style.backgroundRepeat = pageBg.repeat;
+					clone.style.backgroundSize = pageBg.size;
+					clone.style.backgroundPosition = "0 0";
+				}
+				clone.style.backgroundAttachment = "scroll";
+			}
 		}).then(canvas => {
 
 			canvas.toBlob((blob) => {
